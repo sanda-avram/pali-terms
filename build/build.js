@@ -96,7 +96,9 @@ const terms = [];
 function sanitizeFilename(asciiName) {
     return asciiName
         .replace(/[^a-zA-Z0-9_.~-]/g, "")  // remove quotes, spaces, special chars
-        .replace(/\.md$/i, ".html");       // convert .md → .html
+        .replace(/$/i, ".html");       // convert .md → .html
+        // .replace(/[^a-zA-Z0-9_.~-]/g, "")  // remove quotes, spaces, special chars
+        // .replace(/\.md$/i, ".html");       // convert .md → .html
 }
 
 
