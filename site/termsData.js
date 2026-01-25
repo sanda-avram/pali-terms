@@ -26,18 +26,6 @@ const termsData = [
     ]
   },
   {
-    "ascii": "pa~n~na",
-    "htmlFile": "pa~n~na.html",
-    "term": "pañña",
-    "level": 1,
-    "category": "Sutta",
-    "class": "meditation",
-    "keywords": [
-      "wisdom",
-      "clear knowing"
-    ]
-  },
-  {
     "ascii": "Sa\"ngha",
     "htmlFile": "Sangha.html",
     "term": "Saṅgha",
@@ -48,19 +36,6 @@ const termsData = [
       "sangha",
       "community",
       "noble disciples"
-    ]
-  },
-  {
-    "ascii": "satipa.t.thaana",
-    "htmlFile": "satipa.t.thaana.html",
-    "term": "satipaṭṭhāna",
-    "level": 1,
-    "category": "Sutta",
-    "class": "meditation",
-    "keywords": [
-      "mindfulness",
-      "foundations of mindfulness",
-      "practice"
     ]
   },
   {
@@ -87,6 +62,31 @@ const termsData = [
       "tipitaka",
       "pali canon",
       "scriptures"
+    ]
+  },
+  {
+    "ascii": "pa~n~na",
+    "htmlFile": "pa~n~na.html",
+    "term": "pañña",
+    "level": 1,
+    "category": "Sutta",
+    "class": "meditation",
+    "keywords": [
+      "wisdom",
+      "clear knowing"
+    ]
+  },
+  {
+    "ascii": "satipa.t.thaana",
+    "htmlFile": "satipa.t.thaana.html",
+    "term": "satipaṭṭhāna",
+    "level": 1,
+    "category": "Sutta",
+    "class": "meditation",
+    "keywords": [
+      "mindfulness",
+      "foundations of mindfulness",
+      "practice"
     ]
   }
 ];
