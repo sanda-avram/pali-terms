@@ -1,0 +1,26 @@
+{
+  "level": {
+    "default": 3,
+    "map": {
+      "1": 1,
+      "2": 2,
+      "3": 3
+    }
+  },
+  "category": {
+    "default": "Sutta",
+    "map": {
+      "sutta": "Sutta",
+      "abh": "Abhidhamma",
+      "vin": "Vinaya"
+    }
+  },
+  "class": {
+    "default": "general",
+    "map": {
+      "med": "meditation",
+      "prc": "practice"
+    },
+    "allowNew": true
+  }
+}
