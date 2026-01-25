@@ -185,4 +185,10 @@ indexHTML += `
 
 fs.writeFileSync(path.join(siteDir, "index.html"), indexHTML);
 
+// After generating all individual term pages
+const termsDataPath = path.join(siteDir, "termsData.js");
+const jsContent = `const termsData = ${JSON.stringify(terms, null, 2)};`;
+fs.writeFileSync(termsDataPath, jsContent);
+
+
 console.log("Site generation complete!");
