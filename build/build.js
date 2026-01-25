@@ -1,5 +1,6 @@
 const fs = require("fs");
 const path = require("path");
+const { marked } = require('marked');
 
 const paaliDir = path.join(__dirname, "..", "Paali");
 const siteDir = path.join(__dirname, "..", "site");
@@ -92,6 +93,13 @@ const files = fs.readdirSync(paaliDir);
 
 const terms = [];
 
+function sanitizeFilename(asciiName) {
+    return asciiName
+        .replace(/[^a-zA-Z0-9_.~-]/g, "")  // remove quotes, spaces, special chars
+        .replace(/\.md$/i, ".html");       // convert .md → .html
+}
+
+
 files.forEach(file => {
   const filePath = path.join(paaliDir, file);
   const content = fs.readFileSync(filePath, "utf8");
@@ -110,6 +118,8 @@ files.forEach(file => {
 
   const asciiTerm = file.replace(/\.md$/, "");
   const diacriticTerm = toDiacritics(asciiTerm);
+  const bodyHTML = marked(bodyText);
+
 
   // Save term HTML page
   const htmlContent = `
@@ -132,15 +142,16 @@ title="Digital Pali Reader"
 sandbox="allow-same-origin allow-scripts allow-popups allow-forms">
 </iframe>
 
-<p>${bodyText}</p>
+<p>${bodyHTML}</p>
 
 <p><strong>Category:</strong> ${normalizedMeta.category} | <strong>Class:</strong> ${normalizedMeta.class} | <strong>Level:</strong> ${normalizedMeta.level}</p>
 </body>
 </html>
 `;
 
-  fs.writeFileSync(path.join(termsDir, `${asciiTerm}.html`), htmlContent);
-  terms.push({ ascii: asciiTerm, term: diacriticTerm, ...normalizedMeta });
+  const htmlFileName = sanitizeFilename(asciiTerm);
+  fs.writeFileSync(path.join(termsDir, htmlFileName), htmlContent);
+  terms.push({ ascii: asciiTerm, htmlFile: htmlFileName, term: diacriticTerm, ...normalizedMeta });
 });
 
 // Generate index.html
@@ -161,7 +172,7 @@ a { text-decoration: none; color: #006400; }
 `;
 
 terms.sort((a,b) => a.term.localeCompare(b.term)).forEach(t => {
-  indexHTML += `<li><a href="terms/${t.ascii}.html">${t.term}</a> (${t.category}, ${t.class}, level ${t.level})</li>\n`;
+    indexHTML += `<li><a href="terms/${t.htmlFile}">${t.term}</a> (${t.category}, ${t.class}, level ${t.level})</li>\n`;
 });
 
 indexHTML += `
