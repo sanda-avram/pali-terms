@@ -1,6 +1,8 @@
 <!--
-level: 1
-keywords: ["mindfulness", "awareness", "practice"]
+level: 2
+category: sutta
+class: general
+keywords: ["tipitaka", "pali canon", "scriptures"]
 -->
 
 **ti** + **pi.taka**

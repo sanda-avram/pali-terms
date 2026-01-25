@@ -1,4 +1,7 @@
 <!--
+level: 3
+category: sutta
+class: general
 keywords: ["good", "well", "salutation"]
 -->
 

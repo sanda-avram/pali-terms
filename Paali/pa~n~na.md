@@ -1,8 +1,8 @@
 <!--
 level: 1
-category: suttas
+category: sutta
 class: meditation
-keywords: ["wisdom", "awareness", "practice"]
+keywords: ["wisdom", "clear knowing"]
 -->
 
 to know thoroughly, wisdom, dweling in the present moment
