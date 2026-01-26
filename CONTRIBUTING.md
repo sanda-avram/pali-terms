@@ -35,3 +35,17 @@ keywords: ["wisdom", "awareness", "practice"]
 -->
 
 to know thoroughly; wisdom; clear knowing in direct experience
+```
+
+If a term includes external references (videos, talks, texts),
+please place them under a `## References` section in the Markdown body,
+using the following format:
+
+```md
+## References
+
+### Video
+- **Title**
+  - Teacher:
+  - Link:
+  - Timestamp:
