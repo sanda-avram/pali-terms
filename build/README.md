@@ -39,9 +39,9 @@ The build process:
 ## Output directory
 
 - [/site/](../site/)
-  - [/site/index.html](../site/index.html) – main entry point
+  - [index.html](../site/index.html) – main entry point
   - [terms/](../site/terms/) – individual term pages
-  - [/site/termsData.js](../site/termsData.js) – metadata for client-side sorting
+  - [termsData.js](../site/termsData.js) – metadata for client-side sorting
 
 The [/site/](../site/) directory can be published directly (e.g. GitHub Pages).
 
