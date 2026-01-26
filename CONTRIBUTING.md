@@ -16,6 +16,8 @@ No advanced technical knowledge is required.
 3. Add a short metadata block at the top of the file
 4. Add a brief, practice-oriented description
 
+For explanations of diacritics, levels, categories, and classes, see [site/about.html](./site/about.html).
+
 If you are unsure about any part of this, feel free to submit a draft — it can be refined during review.
 
 ---
