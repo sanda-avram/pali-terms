@@ -15,13 +15,13 @@ The goal is simplicity, clarity, and fidelity to the sources.
 - Short, practice-oriented descriptions
 - No attempt to provide exhaustive dictionary definitions
 
-Formal lexical references are provided via external resources (e.g. Digital Pali Reader).
+Formal lexical references are provided via external resources (e.g. [Digital Pali Reader](https://www.digitalpalireader.online/)).
 
 ---
 
 ## Structure
 
-Each Pāḷi term is stored in its own Markdown file inside the `Paali/` directory.
+Each Pāḷi term is stored in its own [Markdown](https://www.markdownguide.org/cheat-sheet/) file inside the [Paali/](Paali/) directory.
 
 - File names use an ASCII-based Pāḷi transliteration (easy to type, easy to version)
 - Diacritics are generated automatically when displayed
@@ -43,7 +43,7 @@ All contributions are reviewed before inclusion, to ensure:
 - clarity
 - alignment with the project’s scope
 
-See `CONTRIBUTING.md` for details.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for details.
 
 ---
 
