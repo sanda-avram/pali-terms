@@ -10,8 +10,8 @@ No advanced technical knowledge is required.
 
 ## How to Contribute a New Term
 
-1. Go to the `Paali/` directory
-2. Create a new Markdown file named after the Pāḷi term using ASCII transliteration  
+1. Go to the [Paali/](Paali/) directory
+2. Create a new [Markdown](https://www.markdownguide.org/cheat-sheet/) file named after the Pāḷi term using ASCII transliteration  
    (example: `pa~n~na.md`)
 3. Add a short metadata block at the top of the file
 4. Add a brief, practice-oriented description
