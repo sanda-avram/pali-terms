@@ -43,6 +43,24 @@ const ul = document.getElementById("termList");
 const select = document.getElementById("sortSelect");
 const searchInput = document.getElementById("searchInput");
 
+
+const diacriticMap = [
+  [/aa/g, 'ā'], [/ii/g, 'ī'], [/uu/g, 'ū'],
+  [/"n/g, 'ṅ'], [/~n/g, 'ñ'],
+  [/\.t/g, 'ṭ'], [/\.d/g, 'ḍ'],
+  [/\.n/g, 'ṇ'], [/\.l/g, 'ḷ'],
+  [/\.m/g, 'ṃ'],
+];
+
+function toDiacritics(str) {
+  let s = str.toLowerCase();
+  diacriticMap.forEach(([re, rep]) => {
+    s = s.replace(re, rep);
+  });
+  return s;
+}
+
+
 function groupBy(items, keyFn) {
     const groups = {};
     items.forEach(item => {
@@ -58,14 +76,21 @@ function renderTerms(mode) {
     ul.innerHTML = "";
 
     let filtered = [...termsData];
-    const query = searchInput.value.toLowerCase().trim();
+    const rawQuery = searchInput.value.trim().toLowerCase();
+    const query = toDiacritics(rawQuery);
+
 
     if (query) {
-        filtered = filtered.filter(t =>
-            t.term.toLowerCase().includes(query) ||
-            t.ascii.toLowerCase().includes(query) ||
-            (t.keywords && t.keywords.some(k => k.toLowerCase().includes(query)))
-        );
+        filtered = filtered.filter(t => {
+          const termDia = t.term.toLowerCase();
+          const ascii = t.ascii.toLowerCase();
+        
+          return (
+            termDia.includes(query) ||
+            ascii.includes(rawQuery) ||
+            (t.keywords && t.keywords.some(k => k.toLowerCase().includes(rawQuery)))
+          );
+        });
     }
 
     let groups = {};
