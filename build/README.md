@@ -53,3 +53,15 @@ From the project root:
 
 ```bash
 node build/build.js
+```
+
+### Dependencies
+
+The build script uses the following Node.js modules:
+
+- `marked` – for converting Markdown content to HTML
+
+Install it once with:
+
+```bash
+npm install marked
