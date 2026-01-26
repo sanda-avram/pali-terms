@@ -69,25 +69,21 @@ function renderTerms(mode) {
     }
 
     let groups = {};
+    const letterNav = document.getElementById("letterNav");
+    letterNav.innerHTML = "";
 
     if (mode === "alphabetical") {
         filtered.sort((a,b)=> a.term.localeCompare(b.term));
         groups = groupBy(filtered, t => t.term[0].toUpperCase());
-        const letterNav = document.getElementById("letterNav");
-        letterNav.innerHTML = "";
         
-        if (mode === "alphabetical") {
-            const letters = Object.keys(groups);
-            letters.forEach(letter => {
-                const a = document.createElement("a");
-                a.href = `#group-${letter}`;
-                a.textContent = letter;
-                a.style.marginRight = "0.5rem";
-                letterNav.appendChild(a);
-            });
-        } else {
-            letterNav.innerHTML = "";
-        }
+        const letters = Object.keys(groups);
+        letters.forEach(letter => {
+            const a = document.createElement("a");
+            a.href = `#group-${letter}`;
+            a.textContent = letter;
+            a.style.marginRight = "0.5rem";
+            letterNav.appendChild(a);
+        });
     }
 
     if (mode === "class") {
