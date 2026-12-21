@@ -6,3 +6,8 @@ In the suttas, anattā is commonly presented through examination of phenomena su
 
 ## Practice
 Observing body and mind without appropriating them as “I” or “mine.” Rather than trying to establish a metaphysical theory of no-self, the practice examines experience and releases identification and clinging.
+
+## References
+
+### Text
+- **Anattalakkhaṇa Sutta** (SN 22.59), the discourse on the characteristic of not-self, Pāḷi with English translation on Pāḷi2English: [read the text](https://sanda-avram.github.io/paali2english/text.html?id=anattalakkhana)
