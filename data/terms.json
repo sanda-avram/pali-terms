@@ -321,6 +321,30 @@
             "file": "terms/ariya.md"
         },
         {
+            "id": "ariyaatthangikamagga",
+            "term": "ariya aṭṭhaṅgika magga",
+            "gloss": "the Noble Eightfold Path",
+            "stage": "intermediate",
+            "themes": [
+                "path",
+                "truths"
+            ],
+            "keywords": [
+                "noble eightfold path",
+                "eightfold path",
+                "eight factors",
+                "middle way"
+            ],
+            "related": [
+                "magga",
+                "maggasacca",
+                "dukkhanirodhagāminī paṭipadā",
+                "sammādiṭṭhi",
+                "sammāsamādhi"
+            ],
+            "file": "terms/ariyaatthangikamagga.md"
+        },
+        {
             "id": "ariyasacca",
             "term": "ariyasacca",
             "gloss": "noble truth (the Four Noble Truths)",
@@ -787,7 +811,8 @@
             ],
             "related": [
                 "lobha",
-                "moha"
+                "moha",
+                "kilesa"
             ],
             "file": "terms/dosa.md"
         },
@@ -837,7 +862,8 @@
                 "maggasacca",
                 "magga",
                 "nirodhasacca",
-                "ariyasacca"
+                "ariyasacca",
+                "ariya aṭṭhaṅgika magga"
             ],
             "file": "terms/dukkhanirodhagamini.md"
         },
@@ -1129,6 +1155,29 @@
             "file": "terms/khandha.md"
         },
         {
+            "id": "kilesa",
+            "term": "kilesa",
+            "gloss": "defilement; impurity of mind (such as greed, aversion and delusion)",
+            "stage": "foundational",
+            "themes": [
+                "defilements"
+            ],
+            "keywords": [
+                "defilement",
+                "defilements",
+                "impurity",
+                "mental impurity",
+                "affliction"
+            ],
+            "related": [
+                "lobha",
+                "dosa",
+                "moha",
+                "taṇhā"
+            ],
+            "file": "terms/kilesa.md"
+        },
+        {
             "id": "kusala",
             "term": "kusala",
             "gloss": "wholesome; skilful; good",
@@ -1168,7 +1217,8 @@
                 "dosa",
                 "moha",
                 "rāga",
-                "taṇhā"
+                "taṇhā",
+                "kilesa"
             ],
             "file": "terms/lobha.md"
         },
@@ -1209,7 +1259,8 @@
             ],
             "related": [
                 "phala",
-                "maggasacca"
+                "maggasacca",
+                "ariya aṭṭhaṅgika magga"
             ],
             "file": "terms/magga.md"
         },
@@ -1230,7 +1281,8 @@
                 "magga",
                 "sammādiṭṭhi",
                 "ariyasacca",
-                "dukkhanirodhagāminī paṭipadā"
+                "dukkhanirodhagāminī paṭipadā",
+                "ariya aṭṭhaṅgika magga"
             ],
             "file": "terms/maggasacca.md"
         },
@@ -1331,7 +1383,8 @@
             "related": [
                 "lobha",
                 "dosa",
-                "avijjā"
+                "avijjā",
+                "kilesa"
             ],
             "file": "terms/moha.md"
         },
@@ -1521,6 +1574,29 @@
                 "vipassanā"
             ],
             "file": "terms/panna.md"
+        },
+        {
+            "id": "papanca",
+            "term": "papañca",
+            "gloss": "mental proliferation; elaboration of thought, especially around the sense of self",
+            "stage": "intermediate",
+            "themes": [
+                "mind",
+                "defilements"
+            ],
+            "keywords": [
+                "proliferation",
+                "mental proliferation",
+                "conceptual proliferation",
+                "elaboration",
+                "overthinking"
+            ],
+            "related": [
+                "saññā",
+                "taṇhā",
+                "anattā"
+            ],
+            "file": "terms/papanca.md"
         },
         {
             "id": "parami",
@@ -2025,6 +2101,30 @@
                 "satipaṭṭhāna"
             ],
             "file": "terms/sampajanna.md"
+        },
+        {
+            "id": "samsara",
+            "term": "saṃsāra",
+            "gloss": "the round of rebirth; wandering on through birth, death and rebirth",
+            "stage": "foundational",
+            "themes": [
+                "teaching",
+                "origination"
+            ],
+            "keywords": [
+                "samsara",
+                "cycle of rebirth",
+                "wandering on",
+                "round of existence",
+                "rebirth"
+            ],
+            "related": [
+                "bhava",
+                "jāti",
+                "nibbāna",
+                "kamma"
+            ],
+            "file": "terms/samsara.md"
         },
         {
             "id": "samudayasacca",
