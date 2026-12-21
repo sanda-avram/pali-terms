@@ -83,19 +83,17 @@ async function render() {
             a.target = "_blank";
             a.rel = "noopener";
         });
-    } else {
-        content.append(el("p", { class: "note-empty" }, "No detailed notes for this term yet."));
     }
 
     const keywords = (term.keywords || []).filter(k => k && k.trim());
 
-    article.replaceChildren(
+    article.replaceChildren(...[
         head,
-        el("div", { class: "term-section" }, content),
+        markdown ? el("div", { class: "term-section" }, content) : null,
         keywords.length ? section("English keywords", el("p", { class: "keyword-list" }, keywords.join(" · "))) : null,
         relatedSection(term, data.terms),
         pager(term, data.terms)
-    );
+    ].filter(Boolean));
 }
 
 render();

@@ -1,5 +1,7 @@
 # Pāḷi Terms
 
+**Website: [sanda-avram.github.io/pali-terms](https://sanda-avram.github.io/pali-terms/)**
+
 A community-maintained list of Pāḷi terms drawn from the Tipiṭaka, intended to support study and practice within the Theravāda Buddhist tradition.
 
 The project was inspired by Pāḷi study undertaken with **Yuttadhammo Bhikkhu**, with an emphasis on staying close to the original Pāḷi texts and their practical meaning in meditation and daily life. The goal is simplicity, clarity, and fidelity to the sources.
