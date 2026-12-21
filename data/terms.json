@@ -26,6 +26,14 @@
             "label": "Community & monastic life"
         },
         {
+            "id": "people",
+            "label": "Buddhas & noble persons"
+        },
+        {
+            "id": "devotion",
+            "label": "Refuge & devotion"
+        },
+        {
             "id": "everyday",
             "label": "Everyday words"
         },
@@ -83,14 +91,14 @@
         },
         {
             "id": "planes",
-            "label": "Realms & planes"
+            "label": "Realms & beings"
         }
     ],
     "terms": [
         {
             "id": "abhidhamma",
             "term": "Abhidhamma",
-            "gloss": "higher teaching; the third basket of the Tipiṭaka",
+            "gloss": "'further teaching'; the third basket of the Tipiṭaka",
             "stage": "intermediate",
             "themes": [
                 "teaching",
@@ -106,6 +114,28 @@
                 "cetasika"
             ],
             "file": "terms/abhidhamma.md"
+        },
+        {
+            "id": "acariya",
+            "term": "ācariya",
+            "gloss": "teacher; meditation or monastic teacher",
+            "stage": "foundational",
+            "themes": [
+                "community"
+            ],
+            "keywords": [
+                "teacher",
+                "master",
+                "ajahn",
+                "ajaan",
+                "mentor"
+            ],
+            "related": [
+                "kalyāṇamitta",
+                "bhikkhu",
+                "sāsana"
+            ],
+            "file": "terms/acariya.md"
         },
         {
             "id": "akusala",
@@ -266,7 +296,8 @@
             "gloss": "worthy one; a fully awakened person",
             "stage": "intermediate",
             "themes": [
-                "awakening"
+                "awakening",
+                "people"
             ],
             "keywords": [
                 "arahant",
@@ -306,7 +337,8 @@
             "gloss": "noble; a noble one (one who has reached a stage of awakening)",
             "stage": "intermediate",
             "themes": [
-                "awakening"
+                "awakening",
+                "people"
             ],
             "keywords": [
                 "noble",
@@ -343,6 +375,29 @@
                 "sammāsamādhi"
             ],
             "file": "terms/ariyaatthangikamagga.md"
+        },
+        {
+            "id": "ariyapuggala",
+            "term": "ariya-puggala",
+            "gloss": "noble person; one who has reached one of the stages of awakening",
+            "stage": "intermediate",
+            "themes": [
+                "people",
+                "awakening"
+            ],
+            "keywords": [
+                "noble person",
+                "noble one",
+                "noble disciple",
+                "eight noble persons"
+            ],
+            "related": [
+                "puthujjana",
+                "ariya",
+                "sotāpatti",
+                "arahant"
+            ],
+            "file": "terms/ariyapuggala.md"
         },
         {
             "id": "ariyasacca",
@@ -383,6 +438,50 @@
                 "jhāna"
             ],
             "file": "terms/arupa.md"
+        },
+        {
+            "id": "asava",
+            "term": "āsava",
+            "gloss": "taint; outflow; canker (of sensuality, becoming and ignorance)",
+            "stage": "intermediate",
+            "themes": [
+                "defilements"
+            ],
+            "keywords": [
+                "taint",
+                "taints",
+                "outflow",
+                "canker",
+                "effluent",
+                "fermentation"
+            ],
+            "related": [
+                "kilesa",
+                "avijjā",
+                "arahant"
+            ],
+            "file": "terms/asava.md"
+        },
+        {
+            "id": "asubha",
+            "term": "asubha",
+            "gloss": "unattractiveness; foulness (contemplation of the unattractive parts of the body)",
+            "stage": "intermediate",
+            "themes": [
+                "meditation"
+            ],
+            "keywords": [
+                "unattractiveness",
+                "foulness",
+                "loathsomeness",
+                "body contemplation"
+            ],
+            "related": [
+                "kāya",
+                "rāga",
+                "satipaṭṭhāna"
+            ],
+            "file": "terms/asubha.md"
         },
         {
             "id": "avijja",
@@ -583,6 +682,26 @@
             "file": "terms/bodhi.md"
         },
         {
+            "id": "bodhisatta",
+            "term": "bodhisatta",
+            "gloss": "a being bound for awakening; the Buddha before his awakening",
+            "stage": "foundational",
+            "themes": [
+                "people"
+            ],
+            "keywords": [
+                "bodhisattva",
+                "future Buddha",
+                "being bound for enlightenment"
+            ],
+            "related": [
+                "Buddha",
+                "pāramī",
+                "bodhi"
+            ],
+            "file": "terms/bodhisatta.md"
+        },
+        {
             "id": "bojjhanga",
             "term": "bojjhaṅga",
             "gloss": "factor of awakening (the seven factors)",
@@ -602,6 +721,27 @@
                 "upekkhā"
             ],
             "file": "terms/bojjhanga.md"
+        },
+        {
+            "id": "brahma",
+            "term": "Brahmā",
+            "gloss": "a high divine being of the Brahma worlds",
+            "stage": "intermediate",
+            "themes": [
+                "planes"
+            ],
+            "keywords": [
+                "brahma",
+                "high god",
+                "divine being",
+                "brahma world"
+            ],
+            "related": [
+                "deva",
+                "brahmavihāra",
+                "rūpāvacara"
+            ],
+            "file": "terms/brahma.md"
         },
         {
             "id": "brahmavihara",
@@ -631,7 +771,8 @@
             "gloss": "the Awakened One",
             "stage": "foundational",
             "themes": [
-                "teaching"
+                "teaching",
+                "people"
             ],
             "keywords": [
                 "buddha",
@@ -640,9 +781,35 @@
             ],
             "related": [
                 "Dhamma",
-                "Saṅgha"
+                "Saṅgha",
+                "Tathāgata",
+                "Sākyamuni",
+                "tiratana"
             ],
             "file": "terms/buddha.md"
+        },
+        {
+            "id": "cankama",
+            "term": "caṅkama",
+            "gloss": "walking meditation; a path for walking up and down in meditation",
+            "stage": "foundational",
+            "themes": [
+                "meditation"
+            ],
+            "keywords": [
+                "walking meditation",
+                "walking path",
+                "cankamana",
+                "walking up and down",
+                "pacing"
+            ],
+            "related": [
+                "sati",
+                "bhāvanā",
+                "kāya",
+                "ānāpānasati"
+            ],
+            "file": "terms/cankama.md"
         },
         {
             "id": "cetana",
@@ -751,6 +918,48 @@
             "file": "terms/dana.md"
         },
         {
+            "id": "deva",
+            "term": "deva",
+            "gloss": "god; deity; heavenly being",
+            "stage": "foundational",
+            "themes": [
+                "planes"
+            ],
+            "keywords": [
+                "god",
+                "gods",
+                "deity",
+                "heavenly being",
+                "celestial"
+            ],
+            "related": [
+                "devatā",
+                "Brahmā",
+                "sugati"
+            ],
+            "file": "terms/deva.md"
+        },
+        {
+            "id": "devata",
+            "term": "devatā",
+            "gloss": "deity; divine being (also a spirit of trees or places)",
+            "stage": "intermediate",
+            "themes": [
+                "planes"
+            ],
+            "keywords": [
+                "deity",
+                "divinity",
+                "spirit",
+                "tree spirit"
+            ],
+            "related": [
+                "deva",
+                "Brahmā"
+            ],
+            "file": "terms/devata.md"
+        },
+        {
             "id": "dhamma",
             "term": "dhamma / Dhamma",
             "gloss": "phenomenon; teaching; principle; (Dhamma) the Buddha's teaching, truth",
@@ -773,6 +982,30 @@
                 "satipaṭṭhāna"
             ],
             "file": "terms/dhamma.md"
+        },
+        {
+            "id": "dhana",
+            "term": "dhana",
+            "gloss": "wealth; treasure (also the seven noble treasures)",
+            "stage": "intermediate",
+            "themes": [
+                "qualities"
+            ],
+            "keywords": [
+                "wealth",
+                "treasure",
+                "noble wealth",
+                "seven treasures"
+            ],
+            "related": [
+                "saddhā",
+                "sīla",
+                "hiri",
+                "ottappa",
+                "dāna",
+                "paññā"
+            ],
+            "file": "terms/dhana.md"
         },
         {
             "id": "dhatu",
@@ -1022,7 +1255,9 @@
             "related": [
                 "samādhi",
                 "samatha",
-                "rūpāvacara"
+                "rūpāvacara",
+                "vitakka",
+                "vicāra"
             ],
             "file": "terms/jhana.md"
         },
@@ -1042,7 +1277,8 @@
                 "mentor"
             ],
             "related": [
-                "Saṅgha"
+                "Saṅgha",
+                "ācariya"
             ],
             "file": "terms/kalyanamitta.md"
         },
@@ -1153,6 +1389,28 @@
                 "upādāna"
             ],
             "file": "terms/khandha.md"
+        },
+        {
+            "id": "khanti",
+            "term": "khanti",
+            "gloss": "patience; forbearance; endurance",
+            "stage": "foundational",
+            "themes": [
+                "qualities",
+                "ethics"
+            ],
+            "keywords": [
+                "patience",
+                "forbearance",
+                "endurance",
+                "tolerance"
+            ],
+            "related": [
+                "pāramī",
+                "mettā",
+                "upekkhā"
+            ],
+            "file": "terms/khanti.md"
         },
         {
             "id": "kilesa",
@@ -1287,6 +1545,27 @@
             "file": "terms/maggasacca.md"
         },
         {
+            "id": "majjhimapatipada",
+            "term": "majjhimā paṭipadā",
+            "gloss": "the middle way, avoiding both sensual indulgence and self-mortification",
+            "stage": "foundational",
+            "themes": [
+                "path",
+                "teaching"
+            ],
+            "keywords": [
+                "middle way",
+                "middle path",
+                "majjhima"
+            ],
+            "related": [
+                "ariya aṭṭhaṅgika magga",
+                "paṭipadā",
+                "dukkhanirodhagāminī paṭipadā"
+            ],
+            "file": "terms/majjhimapatipada.md"
+        },
+        {
             "id": "mano",
             "term": "mano",
             "gloss": "mind; intellect; the mind as the sixth sense",
@@ -1325,6 +1604,27 @@
                 "javana"
             ],
             "file": "terms/manodvara.md"
+        },
+        {
+            "id": "mara",
+            "term": "Māra",
+            "gloss": "the tempter; the personification of death and of the defilements",
+            "stage": "foundational",
+            "themes": [
+                "planes"
+            ],
+            "keywords": [
+                "mara",
+                "tempter",
+                "evil one",
+                "death"
+            ],
+            "related": [
+                "kilesa",
+                "maraṇa",
+                "Buddha"
+            ],
+            "file": "terms/mara.md"
         },
         {
             "id": "marana",
@@ -1411,6 +1711,76 @@
             "file": "terms/mudita.md"
         },
         {
+            "id": "mula",
+            "term": "mūla",
+            "gloss": "root (the three wholesome and three unwholesome roots)",
+            "stage": "intermediate",
+            "themes": [
+                "defilements",
+                "ethics"
+            ],
+            "keywords": [
+                "root",
+                "roots",
+                "root cause",
+                "six roots"
+            ],
+            "related": [
+                "lobha",
+                "dosa",
+                "moha",
+                "kusala",
+                "akusala"
+            ],
+            "file": "terms/mula.md"
+        },
+        {
+            "id": "naga",
+            "term": "nāga",
+            "gloss": "serpent or dragon being; also an elephant, and an epithet of an arahant",
+            "stage": "intermediate",
+            "themes": [
+                "planes"
+            ],
+            "keywords": [
+                "serpent",
+                "dragon",
+                "naga",
+                "elephant",
+                "great one"
+            ],
+            "related": [
+                "deva",
+                "arahant"
+            ],
+            "file": "terms/naga.md"
+        },
+        {
+            "id": "nama",
+            "term": "nāma",
+            "gloss": "name; mentality, the mental side of name-and-form",
+            "stage": "intermediate",
+            "themes": [
+                "mind",
+                "origination"
+            ],
+            "keywords": [
+                "name",
+                "mentality",
+                "mind",
+                "mental phenomena"
+            ],
+            "related": [
+                "nāmarūpa",
+                "rūpa",
+                "vedanā",
+                "saññā",
+                "cetanā",
+                "phassa"
+            ],
+            "file": "terms/nama.md"
+        },
+        {
             "id": "namarupa",
             "term": "nāmarūpa",
             "gloss": "name-and-form; mentality-materiality",
@@ -1488,9 +1858,33 @@
             "related": [
                 "vimutti",
                 "nirodhasacca",
-                "bodhi"
+                "bodhi",
+                "parinibbāna"
             ],
             "file": "terms/nibbana.md"
+        },
+        {
+            "id": "nibbida",
+            "term": "nibbidā",
+            "gloss": "disenchantment; turning away; revulsion",
+            "stage": "intermediate",
+            "themes": [
+                "wisdom"
+            ],
+            "keywords": [
+                "disenchantment",
+                "turning away",
+                "revulsion",
+                "weariness",
+                "dispassion"
+            ],
+            "related": [
+                "vimutti",
+                "anicca",
+                "vipassanā",
+                "nibbāna"
+            ],
+            "file": "terms/nibbida.md"
         },
         {
             "id": "nirodhasacca",
@@ -1551,6 +1945,49 @@
                 "sīla"
             ],
             "file": "terms/ottappa.md"
+        },
+        {
+            "id": "pabbajja",
+            "term": "pabbajjā",
+            "gloss": "going forth into homelessness; novice ordination",
+            "stage": "foundational",
+            "themes": [
+                "community"
+            ],
+            "keywords": [
+                "going forth",
+                "renunciation",
+                "ordination",
+                "novice ordination"
+            ],
+            "related": [
+                "upasampadā",
+                "sāmaṇera",
+                "bhikkhu",
+                "nekkhamma"
+            ],
+            "file": "terms/pabbajja.md"
+        },
+        {
+            "id": "paccekabuddha",
+            "term": "paccekabuddha",
+            "gloss": "solitary Buddha; one awakened by himself who does not establish a teaching",
+            "stage": "intermediate",
+            "themes": [
+                "people"
+            ],
+            "keywords": [
+                "solitary buddha",
+                "private buddha",
+                "silent buddha",
+                "pratyekabuddha"
+            ],
+            "related": [
+                "Buddha",
+                "arahant",
+                "bodhi"
+            ],
+            "file": "terms/paccekabuddha.md"
         },
         {
             "id": "panna",
@@ -1621,6 +2058,28 @@
             "file": "terms/parami.md"
         },
         {
+            "id": "parinibbana",
+            "term": "parinibbāna",
+            "gloss": "final nibbāna; the passing away of an awakened one",
+            "stage": "intermediate",
+            "themes": [
+                "wisdom",
+                "people"
+            ],
+            "keywords": [
+                "final nibbana",
+                "parinirvana",
+                "passing away of the Buddha",
+                "final release"
+            ],
+            "related": [
+                "nibbāna",
+                "Buddha",
+                "arahant"
+            ],
+            "file": "terms/parinibbana.md"
+        },
+        {
             "id": "paticcasamuppada",
             "term": "paṭiccasamuppāda",
             "gloss": "dependent origination; conditioned arising",
@@ -1641,6 +2100,73 @@
                 "upādāna"
             ],
             "file": "terms/paticcasamuppada.md"
+        },
+        {
+            "id": "patimokkha",
+            "term": "Pātimokkha",
+            "gloss": "the code of monastic rules, recited on uposatha days",
+            "stage": "intermediate",
+            "themes": [
+                "community"
+            ],
+            "keywords": [
+                "patimokkha",
+                "monastic code",
+                "monastic rules",
+                "precepts of monks and nuns"
+            ],
+            "related": [
+                "Vinaya",
+                "uposatha",
+                "sīla",
+                "bhikkhu",
+                "bhikkhunī"
+            ],
+            "file": "terms/patimokkha.md"
+        },
+        {
+            "id": "patipada",
+            "term": "paṭipadā",
+            "gloss": "way; path; course of practice",
+            "stage": "foundational",
+            "themes": [
+                "path"
+            ],
+            "keywords": [
+                "way",
+                "path",
+                "practice",
+                "method",
+                "mode of progress"
+            ],
+            "related": [
+                "magga",
+                "majjhimā paṭipadā",
+                "dukkhanirodhagāminī paṭipadā",
+                "paṭipatti"
+            ],
+            "file": "terms/patipada.md"
+        },
+        {
+            "id": "patipatti",
+            "term": "paṭipatti",
+            "gloss": "practice; putting the teaching into practice",
+            "stage": "foundational",
+            "themes": [
+                "path",
+                "meditation"
+            ],
+            "keywords": [
+                "practice",
+                "practical application",
+                "pariyatti patipatti pativedha"
+            ],
+            "related": [
+                "paṭipadā",
+                "bhāvanā",
+                "sāsana"
+            ],
+            "file": "terms/patipatti.md"
         },
         {
             "id": "patisandhi",
@@ -1725,6 +2251,29 @@
             "file": "terms/piti.md"
         },
         {
+            "id": "puja",
+            "term": "pūjā",
+            "gloss": "honouring; offering; devotional worship",
+            "stage": "foundational",
+            "themes": [
+                "devotion"
+            ],
+            "keywords": [
+                "offering",
+                "worship",
+                "homage",
+                "honouring",
+                "devotion",
+                "puja"
+            ],
+            "related": [
+                "tiratana",
+                "tisaraṇa",
+                "dāna"
+            ],
+            "file": "terms/puja.md"
+        },
+        {
             "id": "punna",
             "term": "puñña",
             "gloss": "merit; goodness; meritorious deed",
@@ -1743,6 +2292,26 @@
                 "sīla"
             ],
             "file": "terms/punna.md"
+        },
+        {
+            "id": "puthujjana",
+            "term": "puthujjana",
+            "gloss": "ordinary person; worldling, one not yet a noble one",
+            "stage": "foundational",
+            "themes": [
+                "people"
+            ],
+            "keywords": [
+                "ordinary person",
+                "worldling",
+                "unawakened person"
+            ],
+            "related": [
+                "ariya-puggala",
+                "ariya",
+                "sakkāya-diṭṭhi"
+            ],
+            "file": "terms/puthujjana.md"
         },
         {
             "id": "raga",
@@ -1864,6 +2433,50 @@
             "file": "terms/sakadagami.md"
         },
         {
+            "id": "sakkayaditthi",
+            "term": "sakkāya-diṭṭhi",
+            "gloss": "identity view; the view that there is a self in the aggregates",
+            "stage": "intermediate",
+            "themes": [
+                "defilements",
+                "awakening"
+            ],
+            "keywords": [
+                "identity view",
+                "self view",
+                "personality view",
+                "first fetter"
+            ],
+            "related": [
+                "anattā",
+                "khandha",
+                "sotāpatti",
+                "puthujjana"
+            ],
+            "file": "terms/sakkayaditthi.md"
+        },
+        {
+            "id": "sakyamuni",
+            "term": "Sākyamuni",
+            "gloss": "the sage of the Sakyans; a name of the Buddha Gotama",
+            "stage": "foundational",
+            "themes": [
+                "people"
+            ],
+            "keywords": [
+                "shakyamuni",
+                "sakyamuni",
+                "Gotama",
+                "Buddha"
+            ],
+            "related": [
+                "Buddha",
+                "Tathāgata",
+                "sugata"
+            ],
+            "file": "terms/sakyamuni.md"
+        },
+        {
             "id": "salayatana",
             "term": "saḷāyatana",
             "gloss": "the six sense bases",
@@ -1904,6 +2517,69 @@
                 "sammāsamādhi"
             ],
             "file": "terms/samadhi.md"
+        },
+        {
+            "id": "samana",
+            "term": "samaṇa",
+            "gloss": "recluse; ascetic; wandering contemplative",
+            "stage": "foundational",
+            "themes": [
+                "people",
+                "community"
+            ],
+            "keywords": [
+                "recluse",
+                "ascetic",
+                "contemplative",
+                "renunciant"
+            ],
+            "related": [
+                "bhikkhu",
+                "pabbajjā"
+            ],
+            "file": "terms/samana.md"
+        },
+        {
+            "id": "samanera",
+            "term": "sāmaṇera",
+            "gloss": "novice monk",
+            "stage": "foundational",
+            "themes": [
+                "community"
+            ],
+            "keywords": [
+                "novice",
+                "novice monk",
+                "samanera"
+            ],
+            "related": [
+                "sāmaṇerī",
+                "pabbajjā",
+                "upasampadā",
+                "bhikkhu"
+            ],
+            "file": "terms/samanera.md"
+        },
+        {
+            "id": "samaneri",
+            "term": "sāmaṇerī",
+            "gloss": "novice nun",
+            "stage": "foundational",
+            "themes": [
+                "community"
+            ],
+            "keywords": [
+                "novice",
+                "novice nun",
+                "samaneri"
+            ],
+            "related": [
+                "sāmaṇera",
+                "pabbajjā",
+                "upasampadā",
+                "bhikkhunī"
+            ],
+            "file": "terms/samaneri.md"
         },
         {
             "id": "samatha",
@@ -2084,6 +2760,28 @@
             "file": "terms/sammavayama.md"
         },
         {
+            "id": "sammuti",
+            "term": "sammuti",
+            "gloss": "convention; conventional truth; agreement",
+            "stage": "specialized",
+            "themes": [
+                "abhidhamma",
+                "wisdom"
+            ],
+            "keywords": [
+                "convention",
+                "conventional truth",
+                "conventional reality",
+                "relative truth",
+                "consensus"
+            ],
+            "related": [
+                "Abhidhamma",
+                "anattā"
+            ],
+            "file": "terms/sammuti.md"
+        },
+        {
             "id": "sampajanna",
             "term": "sampajañña",
             "gloss": "clear comprehension; full awareness",
@@ -2216,6 +2914,28 @@
             "file": "terms/sanna.md"
         },
         {
+            "id": "sasana",
+            "term": "sāsana",
+            "gloss": "the Buddha's dispensation; the teaching as a living tradition",
+            "stage": "intermediate",
+            "themes": [
+                "teaching"
+            ],
+            "keywords": [
+                "dispensation",
+                "teaching",
+                "buddhism",
+                "sasana",
+                "instruction"
+            ],
+            "related": [
+                "Dhamma",
+                "Saṅgha",
+                "paṭipatti"
+            ],
+            "file": "terms/sasana.md"
+        },
+        {
             "id": "sati",
             "term": "sati",
             "gloss": "mindfulness; remembering",
@@ -2322,6 +3042,48 @@
             "file": "terms/sotthi.md"
         },
         {
+            "id": "sugata",
+            "term": "sugata",
+            "gloss": "the well-gone one; an epithet of the Buddha",
+            "stage": "intermediate",
+            "themes": [
+                "people"
+            ],
+            "keywords": [
+                "well-gone",
+                "well-farer",
+                "sublime one",
+                "epithet of the Buddha"
+            ],
+            "related": [
+                "Buddha",
+                "Tathāgata",
+                "Sākyamuni"
+            ],
+            "file": "terms/sugata.md"
+        },
+        {
+            "id": "sugati",
+            "term": "sugati",
+            "gloss": "good destination; happy rebirth",
+            "stage": "intermediate",
+            "themes": [
+                "planes"
+            ],
+            "keywords": [
+                "good destination",
+                "happy rebirth",
+                "fortunate realm",
+                "heaven"
+            ],
+            "related": [
+                "deva",
+                "kamma",
+                "saṃsāra"
+            ],
+            "file": "terms/sugati.md"
+        },
+        {
             "id": "sukha",
             "term": "sukha",
             "gloss": "happiness; pleasure; pleasantness; ease; well-being",
@@ -2389,6 +3151,27 @@
             "file": "terms/tanha.md"
         },
         {
+            "id": "tathagata",
+            "term": "Tathāgata",
+            "gloss": "the thus-gone (or thus-come) one; the Buddha's way of referring to himself",
+            "stage": "foundational",
+            "themes": [
+                "people"
+            ],
+            "keywords": [
+                "tathagata",
+                "thus gone",
+                "thus come",
+                "epithet of the Buddha"
+            ],
+            "related": [
+                "Buddha",
+                "sugata",
+                "Sākyamuni"
+            ],
+            "file": "terms/tathagata.md"
+        },
+        {
             "id": "tilakkhana",
             "term": "tilakkhaṇa",
             "gloss": "the three characteristics: impermanence, unsatisfactoriness, not-self",
@@ -2431,6 +3214,50 @@
             "file": "terms/tipitaka.md"
         },
         {
+            "id": "tiratana",
+            "term": "tiratana",
+            "gloss": "the Triple Gem: the Buddha, the Dhamma and the Saṅgha",
+            "stage": "foundational",
+            "themes": [
+                "devotion",
+                "teaching"
+            ],
+            "keywords": [
+                "triple gem",
+                "three jewels",
+                "three treasures",
+                "triratna"
+            ],
+            "related": [
+                "Buddha",
+                "Dhamma",
+                "Saṅgha",
+                "tisaraṇa"
+            ],
+            "file": "terms/tiratana.md"
+        },
+        {
+            "id": "tisarana",
+            "term": "tisaraṇa",
+            "gloss": "the threefold refuge in the Buddha, the Dhamma and the Saṅgha",
+            "stage": "foundational",
+            "themes": [
+                "devotion"
+            ],
+            "keywords": [
+                "three refuges",
+                "taking refuge",
+                "refuge",
+                "going for refuge"
+            ],
+            "related": [
+                "tiratana",
+                "upāsaka",
+                "pūjā"
+            ],
+            "file": "terms/tisarana.md"
+        },
+        {
             "id": "upadana",
             "term": "upādāna",
             "gloss": "clinging; grasping; fuel",
@@ -2470,6 +3297,27 @@
                 "Saṅgha"
             ],
             "file": "terms/upasaka.md"
+        },
+        {
+            "id": "upasampada",
+            "term": "upasampadā",
+            "gloss": "higher ordination; full admission as a bhikkhu or bhikkhunī",
+            "stage": "intermediate",
+            "themes": [
+                "community"
+            ],
+            "keywords": [
+                "higher ordination",
+                "full ordination",
+                "acceptance"
+            ],
+            "related": [
+                "pabbajjā",
+                "bhikkhu",
+                "bhikkhunī",
+                "Vinaya"
+            ],
+            "file": "terms/upasampada.md"
         },
         {
             "id": "upasika",
@@ -2514,6 +3362,72 @@
             "file": "terms/upekkha.md"
         },
         {
+            "id": "uposatha",
+            "term": "uposatha",
+            "gloss": "observance day at the new and full moon (and half-moons), when the Pātimokkha is recited and lay people keep extra precepts",
+            "stage": "foundational",
+            "themes": [
+                "community",
+                "devotion"
+            ],
+            "keywords": [
+                "observance day",
+                "moon day",
+                "sabbath",
+                "eight precepts"
+            ],
+            "related": [
+                "Pātimokkha",
+                "sīla",
+                "upāsaka"
+            ],
+            "file": "terms/uposatha.md"
+        },
+        {
+            "id": "vassa",
+            "term": "vassa",
+            "gloss": "rains retreat; the three-month rainy-season residence; also a year of monastic seniority",
+            "stage": "foundational",
+            "themes": [
+                "community"
+            ],
+            "keywords": [
+                "rains retreat",
+                "rainy season",
+                "vassa",
+                "lent",
+                "monastic year"
+            ],
+            "related": [
+                "bhikkhu",
+                "bhikkhunī",
+                "Vinaya"
+            ],
+            "file": "terms/vassa.md"
+        },
+        {
+            "id": "vatta",
+            "term": "vaṭṭa",
+            "gloss": "round; cycle of existence (the rounds of defilement, action and result)",
+            "stage": "intermediate",
+            "themes": [
+                "origination"
+            ],
+            "keywords": [
+                "round",
+                "cycle",
+                "round of rebirth",
+                "three rounds"
+            ],
+            "related": [
+                "saṃsāra",
+                "kilesa",
+                "kamma",
+                "vipāka"
+            ],
+            "file": "terms/vatta.md"
+        },
+        {
             "id": "vedana",
             "term": "vedanā",
             "gloss": "feeling; sensation (pleasant, unpleasant or neutral)",
@@ -2535,6 +3449,27 @@
                 "dukkha"
             ],
             "file": "terms/vedana.md"
+        },
+        {
+            "id": "vicara",
+            "term": "vicāra",
+            "gloss": "sustained thought; examining; keeping the mind on its object",
+            "stage": "intermediate",
+            "themes": [
+                "meditation",
+                "mind"
+            ],
+            "keywords": [
+                "sustained thought",
+                "sustained application",
+                "examination",
+                "evaluation"
+            ],
+            "related": [
+                "vitakka",
+                "jhāna"
+            ],
+            "file": "terms/vicara.md"
         },
         {
             "id": "vijja",
@@ -2658,7 +3593,8 @@
                 "paññā",
                 "anicca",
                 "dukkha",
-                "anattā"
+                "anattā",
+                "caṅkama"
             ],
             "file": "terms/vipassana.md"
         },
@@ -2683,6 +3619,28 @@
                 "bala"
             ],
             "file": "terms/viriya.md"
+        },
+        {
+            "id": "vitakka",
+            "term": "vitakka",
+            "gloss": "applied thought; directing the mind to an object; thinking",
+            "stage": "intermediate",
+            "themes": [
+                "meditation",
+                "mind"
+            ],
+            "keywords": [
+                "applied thought",
+                "initial application",
+                "thinking",
+                "directed thought"
+            ],
+            "related": [
+                "vicāra",
+                "jhāna",
+                "sammāsaṅkappa"
+            ],
+            "file": "terms/vitakka.md"
         }
     ]
 }
