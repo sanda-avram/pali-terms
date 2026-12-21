@@ -336,7 +336,8 @@
                 "dukkhasacca",
                 "samudayasacca",
                 "nirodhasacca",
-                "maggasacca"
+                "maggasacca",
+                "dukkhanirodhagāminī paṭipadā"
             ],
             "file": "terms/ariyasacca.md"
         },
@@ -817,6 +818,30 @@
             "file": "terms/dukkha.md"
         },
         {
+            "id": "dukkhanirodhagamini",
+            "term": "dukkhanirodhagāminī paṭipadā",
+            "gloss": "the way leading to the cessation of suffering (the fourth noble truth)",
+            "stage": "intermediate",
+            "themes": [
+                "truths",
+                "path"
+            ],
+            "keywords": [
+                "way leading to the cessation of suffering",
+                "path to the end of suffering",
+                "fourth noble truth",
+                "middle way",
+                "practice"
+            ],
+            "related": [
+                "maggasacca",
+                "magga",
+                "nirodhasacca",
+                "ariyasacca"
+            ],
+            "file": "terms/dukkhanirodhagamini.md"
+        },
+        {
             "id": "dukkhasacca",
             "term": "dukkhasacca",
             "gloss": "the noble truth of suffering",
@@ -1204,7 +1229,8 @@
             "related": [
                 "magga",
                 "sammādiṭṭhi",
-                "ariyasacca"
+                "ariyasacca",
+                "dukkhanirodhagāminī paṭipadā"
             ],
             "file": "terms/maggasacca.md"
         },
@@ -1427,7 +1453,8 @@
             ],
             "related": [
                 "nibbāna",
-                "ariyasacca"
+                "ariyasacca",
+                "dukkhanirodhagāminī paṭipadā"
             ],
             "file": "terms/nirodhasacca.md"
         },
