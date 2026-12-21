@@ -1,54 +1,46 @@
-# Pali Terms
+# Pāḷi Terms
 
-This project is a community-maintained list of Pāḷi terms drawn from the Tipiṭaka, intended to support study and practice within the Theravāda Buddhist tradition.
+A community-maintained list of Pāḷi terms drawn from the Tipiṭaka, intended to support study and practice within the Theravāda Buddhist tradition.
 
-The project was inspired by Pāḷi study undertaken with **Yuttadhammo Bhikkhu**, with an emphasis on staying close to the original Pāḷi texts and their practical meaning in meditation and daily life.
-
-The goal is simplicity, clarity, and fidelity to the sources.
-
----
+The project was inspired by Pāḷi study undertaken with **Yuttadhammo Bhikkhu**, with an emphasis on staying close to the original Pāḷi texts and their practical meaning in meditation and daily life. The goal is simplicity, clarity, and fidelity to the sources.
 
 ## Scope
 
 - Pāḷi terms as they appear in the **Tipiṭaka**
 - English keywords for search and orientation
 - Short, practice-oriented descriptions
-- No attempt to provide exhaustive dictionary definitions
-
-Formal lexical references are provided via external resources (e.g. [Digital Pali Reader](https://www.digitalpalireader.online/)).
-
----
+- No attempt to provide exhaustive dictionary definitions; for those, see the [Digital Pāḷi Reader](https://www.digitalpalireader.online/)
 
 ## Structure
 
-Each Pāḷi term is stored in its own [Markdown](https://www.markdownguide.org/cheat-sheet/) file inside the [Paali/](Paali/) directory.
+The site is plain HTML, CSS and JavaScript. There is no build step: edit a file, reload the page.
 
-- File names use an ASCII-based Pāḷi transliteration (easy to type, easy to version)
-- Diacritics are generated automatically when displayed
-- Metadata is stored in a comment block at the top of each file
+```
+index.html          list of terms: search, filter by stage and theme, group A–Z / theme / stage
+term.html           one term (term.html?id=panna)
+about.html          stages, themes, how to type diacritics
+css/style.css
+js/common.js        shared helpers (loading data, diacritic-insensitive matching)
+js/search.js        the list page
+js/term.js          the term page; converts the term's Markdown to HTML with marked.js
+js/vendor/          marked.js (MIT licence)
+data/terms.json     metadata for every term
+terms/*.md          the text for each term
+```
 
-This structure is designed to be:
-- easy to maintain
-- easy to review
-- easy for new contributors to understand
+Each term has:
 
----
+- one entry in [data/terms.json](data/terms.json) with its name, short gloss, stage, themes, English keywords and related terms;
+- one [Markdown](https://www.markdownguide.org/cheat-sheet/) file in [terms/](terms/) with the longer text (Lexical, Contextual, Practice, word parts, references). The file may be empty.
 
-## Community and Review
+The site loads files with `fetch`, so open it through a web server (for example `python3 -m http.server`), not by double-clicking `index.html`.
 
-Anyone is welcome to contribute terms or improvements.
+## Community and review
 
-All contributions are reviewed before inclusion, to ensure:
-- consistency
-- clarity
-- alignment with the project’s scope
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) for details.
-
----
+Anyone is welcome to contribute terms or improvements. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Intention
 
-This project is offered as a small act of service (dāna) to the community of practitioners and students of the Buddha’s teaching.
+This project is offered as a small act of service (dāna) to the community of practitioners and students of the Buddha's teaching.
 
 May it be of benefit.

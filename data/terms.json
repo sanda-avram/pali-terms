@@ -1,0 +1,2561 @@
+{
+    "stages": [
+        {
+            "id": "foundational",
+            "label": "Foundational",
+            "description": "Core words met from the very beginning of study and practice."
+        },
+        {
+            "id": "intermediate",
+            "label": "Intermediate",
+            "description": "Terms from the grouped teachings: Four Noble Truths, Eightfold Path, aggregates, dependent origination."
+        },
+        {
+            "id": "specialized",
+            "label": "Specialized",
+            "description": "Technical terms, mostly from the Abhidhamma and the commentaries."
+        }
+    ],
+    "themes": [
+        {
+            "id": "teaching",
+            "label": "Teaching & texts"
+        },
+        {
+            "id": "community",
+            "label": "Community & monastic life"
+        },
+        {
+            "id": "everyday",
+            "label": "Everyday words"
+        },
+        {
+            "id": "mind",
+            "label": "Mind & experience"
+        },
+        {
+            "id": "meditation",
+            "label": "Meditation practice"
+        },
+        {
+            "id": "ethics",
+            "label": "Ethics & action"
+        },
+        {
+            "id": "characteristics",
+            "label": "Three characteristics"
+        },
+        {
+            "id": "defilements",
+            "label": "Defilements"
+        },
+        {
+            "id": "wisdom",
+            "label": "Wisdom & liberation"
+        },
+        {
+            "id": "truths",
+            "label": "Four Noble Truths"
+        },
+        {
+            "id": "path",
+            "label": "Noble Eightfold Path"
+        },
+        {
+            "id": "aggregates",
+            "label": "Five aggregates"
+        },
+        {
+            "id": "origination",
+            "label": "Dependent origination"
+        },
+        {
+            "id": "qualities",
+            "label": "Qualities for awakening"
+        },
+        {
+            "id": "awakening",
+            "label": "Stages of awakening"
+        },
+        {
+            "id": "abhidhamma",
+            "label": "Abhidhamma & mind-process"
+        },
+        {
+            "id": "planes",
+            "label": "Realms & planes"
+        }
+    ],
+    "terms": [
+        {
+            "id": "abhidhamma",
+            "term": "Abhidhamma",
+            "gloss": "higher teaching; the third basket of the Tipiṭaka",
+            "stage": "intermediate",
+            "themes": [
+                "teaching",
+                "abhidhamma"
+            ],
+            "keywords": [
+                "higher teaching",
+                "abhidhamma pitaka",
+                "systematic philosophy"
+            ],
+            "related": [
+                "Tipiṭaka",
+                "cetasika"
+            ],
+            "file": "terms/abhidhamma.md"
+        },
+        {
+            "id": "akusala",
+            "term": "akusala",
+            "gloss": "unwholesome; unskilful",
+            "stage": "foundational",
+            "themes": [
+                "ethics"
+            ],
+            "keywords": [
+                "unwholesome",
+                "unskilful",
+                "unskillful",
+                "harmful"
+            ],
+            "related": [
+                "kusala",
+                "lobha",
+                "dosa",
+                "moha"
+            ],
+            "file": "terms/akusala.md"
+        },
+        {
+            "id": "anagami",
+            "term": "anāgāmī",
+            "gloss": "non-returner; the third stage of awakening",
+            "stage": "specialized",
+            "themes": [
+                "awakening"
+            ],
+            "keywords": [
+                "non-returner",
+                "third stage"
+            ],
+            "related": [
+                "sakadāgāmī",
+                "arahatta"
+            ],
+            "file": "terms/anagami.md"
+        },
+        {
+            "id": "anapanasati",
+            "term": "ānāpānasati",
+            "gloss": "mindfulness of breathing",
+            "stage": "foundational",
+            "themes": [
+                "meditation"
+            ],
+            "keywords": [
+                "mindfulness of breathing",
+                "breath meditation",
+                "in-and-out breathing"
+            ],
+            "related": [
+                "sati",
+                "samatha",
+                "satipaṭṭhāna"
+            ],
+            "file": "terms/anapanasati.md"
+        },
+        {
+            "id": "anatta",
+            "term": "anattā",
+            "gloss": "not-self; not belonging to a self; not subject to ownership or control",
+            "stage": "foundational",
+            "themes": [
+                "characteristics"
+            ],
+            "keywords": [
+                "not-self",
+                "non-self",
+                "not mine",
+                "not I",
+                "selflessness",
+                "lack of control"
+            ],
+            "related": [
+                "anicca",
+                "dukkha",
+                "khandha",
+                "upādāna",
+                "paññā"
+            ],
+            "file": "terms/anatta.md"
+        },
+        {
+            "id": "anicca",
+            "term": "anicca",
+            "gloss": "impermanent; inconstant; subject to change",
+            "stage": "foundational",
+            "themes": [
+                "characteristics"
+            ],
+            "keywords": [
+                "impermanent",
+                "impermanence",
+                "inconstancy",
+                "change",
+                "unstable",
+                "arising and passing"
+            ],
+            "related": [
+                "dukkha",
+                "anattā",
+                "aniccatā",
+                "vipassanā"
+            ],
+            "file": "terms/anicca.md"
+        },
+        {
+            "id": "aniccata",
+            "term": "aniccatā",
+            "gloss": "impermanence; inconstancy; the characteristic of being impermanent",
+            "stage": "foundational",
+            "themes": [
+                "characteristics"
+            ],
+            "keywords": [
+                "impermanence",
+                "inconstancy",
+                "change",
+                "three marks",
+                "conditioned phenomena"
+            ],
+            "related": [
+                "anicca",
+                "dukkha",
+                "anattā",
+                "tilakkhaṇa"
+            ],
+            "file": "terms/aniccata.md"
+        },
+        {
+            "id": "appamada",
+            "term": "appamāda",
+            "gloss": "heedfulness; diligence; non-negligence",
+            "stage": "foundational",
+            "themes": [
+                "meditation",
+                "ethics"
+            ],
+            "keywords": [
+                "heedfulness",
+                "diligence",
+                "vigilance",
+                "carefulness"
+            ],
+            "related": [
+                "sati",
+                "viriya"
+            ],
+            "file": "terms/appamada.md"
+        },
+        {
+            "id": "arahant",
+            "term": "arahant",
+            "gloss": "worthy one; a fully awakened person",
+            "stage": "intermediate",
+            "themes": [
+                "awakening"
+            ],
+            "keywords": [
+                "arahant",
+                "arhat",
+                "worthy one",
+                "fully awakened"
+            ],
+            "related": [
+                "arahatta",
+                "nibbāna"
+            ],
+            "file": "terms/arahant.md"
+        },
+        {
+            "id": "arahatta",
+            "term": "arahatta",
+            "gloss": "arahantship; the fourth and final stage of awakening",
+            "stage": "specialized",
+            "themes": [
+                "awakening"
+            ],
+            "keywords": [
+                "arahantship",
+                "full awakening",
+                "fourth stage"
+            ],
+            "related": [
+                "arahant",
+                "anāgāmī",
+                "nibbāna"
+            ],
+            "file": "terms/arahatta.md"
+        },
+        {
+            "id": "ariya",
+            "term": "ariya",
+            "gloss": "noble; a noble one (one who has reached a stage of awakening)",
+            "stage": "intermediate",
+            "themes": [
+                "awakening"
+            ],
+            "keywords": [
+                "noble",
+                "noble one",
+                "noble disciple"
+            ],
+            "related": [
+                "sotāpatti",
+                "arahant",
+                "ariyasacca"
+            ],
+            "file": "terms/ariya.md"
+        },
+        {
+            "id": "ariyasacca",
+            "term": "ariyasacca",
+            "gloss": "noble truth (the Four Noble Truths)",
+            "stage": "intermediate",
+            "themes": [
+                "truths"
+            ],
+            "keywords": [
+                "noble truth",
+                "four noble truths"
+            ],
+            "related": [
+                "dukkhasacca",
+                "samudayasacca",
+                "nirodhasacca",
+                "maggasacca"
+            ],
+            "file": "terms/ariyasacca.md"
+        },
+        {
+            "id": "arupa",
+            "term": "arūpa",
+            "gloss": "formless (realm or attainment)",
+            "stage": "specialized",
+            "themes": [
+                "planes"
+            ],
+            "keywords": [
+                "formless",
+                "immaterial",
+                "formless realm"
+            ],
+            "related": [
+                "rūpāvacara",
+                "jhāna"
+            ],
+            "file": "terms/arupa.md"
+        },
+        {
+            "id": "avijja",
+            "term": "avijjā",
+            "gloss": "ignorance; not knowing (the Four Noble Truths)",
+            "stage": "foundational",
+            "themes": [
+                "defilements",
+                "origination"
+            ],
+            "keywords": [
+                "ignorance",
+                "unknowing",
+                "delusion"
+            ],
+            "related": [
+                "vijjā",
+                "moha",
+                "paṭiccasamuppāda"
+            ],
+            "file": "terms/avijja.md"
+        },
+        {
+            "id": "ayatana",
+            "term": "āyatana",
+            "gloss": "sense base; sphere (the twelve sense bases)",
+            "stage": "specialized",
+            "themes": [
+                "abhidhamma",
+                "mind"
+            ],
+            "keywords": [
+                "sense base",
+                "sense bases",
+                "sphere",
+                "twelve bases"
+            ],
+            "related": [
+                "saḷāyatana",
+                "dhātu",
+                "phassa"
+            ],
+            "file": "terms/ayatana.md"
+        },
+        {
+            "id": "bala",
+            "term": "bala",
+            "gloss": "power; strength (the five powers)",
+            "stage": "intermediate",
+            "themes": [
+                "qualities"
+            ],
+            "keywords": [
+                "power",
+                "powers",
+                "five powers",
+                "strength"
+            ],
+            "related": [
+                "indriya"
+            ],
+            "file": "terms/bala.md"
+        },
+        {
+            "id": "bhante",
+            "term": "bhante",
+            "gloss": "venerable sir; polite form of address to a monk",
+            "stage": "foundational",
+            "themes": [
+                "everyday",
+                "community"
+            ],
+            "keywords": [
+                "polite address",
+                "venerable sir",
+                "reverend"
+            ],
+            "related": [
+                "bhikkhu",
+                "Saṅgha"
+            ],
+            "file": "terms/bhante.md"
+        },
+        {
+            "id": "bhava",
+            "term": "bhava",
+            "gloss": "becoming; existence",
+            "stage": "intermediate",
+            "themes": [
+                "origination"
+            ],
+            "keywords": [
+                "becoming",
+                "existence",
+                "being"
+            ],
+            "related": [
+                "upādāna",
+                "jāti"
+            ],
+            "file": "terms/bhava.md"
+        },
+        {
+            "id": "bhavana",
+            "term": "bhāvanā",
+            "gloss": "mental development; cultivation; meditation",
+            "stage": "foundational",
+            "themes": [
+                "meditation"
+            ],
+            "keywords": [
+                "meditation",
+                "cultivation",
+                "development",
+                "mental training"
+            ],
+            "related": [
+                "samatha",
+                "vipassanā"
+            ],
+            "file": "terms/bhavana.md"
+        },
+        {
+            "id": "bhavanga",
+            "term": "bhavaṅga",
+            "gloss": "life-continuum; the passive stream of consciousness",
+            "stage": "specialized",
+            "themes": [
+                "abhidhamma"
+            ],
+            "keywords": [
+                "life-continuum",
+                "life continuum",
+                "subconscious",
+                "stream of being"
+            ],
+            "related": [
+                "javana",
+                "paṭisandhi",
+                "cuti"
+            ],
+            "file": "terms/bhavanga.md"
+        },
+        {
+            "id": "bhikkhu",
+            "term": "bhikkhu",
+            "gloss": "monk; Buddhist monk; almsman",
+            "stage": "foundational",
+            "themes": [
+                "community"
+            ],
+            "keywords": [
+                "monk",
+                "Buddhist monk",
+                "almsman"
+            ],
+            "related": [
+                "bhikkhunī",
+                "Saṅgha",
+                "bhante"
+            ],
+            "file": "terms/bhikkhu.md"
+        },
+        {
+            "id": "bhikkhuni",
+            "term": "bhikkhunī",
+            "gloss": "nun; Buddhist nun",
+            "stage": "foundational",
+            "themes": [
+                "community"
+            ],
+            "keywords": [
+                "nun",
+                "Buddhist nun"
+            ],
+            "related": [
+                "bhikkhu",
+                "Saṅgha"
+            ],
+            "file": "terms/bhikkhuni.md"
+        },
+        {
+            "id": "bodhi",
+            "term": "bodhi",
+            "gloss": "awakening; enlightenment",
+            "stage": "foundational",
+            "themes": [
+                "wisdom"
+            ],
+            "keywords": [
+                "awakening",
+                "enlightenment"
+            ],
+            "related": [
+                "Buddha",
+                "bojjhaṅga"
+            ],
+            "file": "terms/bodhi.md"
+        },
+        {
+            "id": "bojjhanga",
+            "term": "bojjhaṅga",
+            "gloss": "factor of awakening (the seven factors)",
+            "stage": "intermediate",
+            "themes": [
+                "qualities"
+            ],
+            "keywords": [
+                "factors of awakening",
+                "seven factors of enlightenment"
+            ],
+            "related": [
+                "sati",
+                "viriya",
+                "pīti",
+                "samādhi",
+                "upekkhā"
+            ],
+            "file": "terms/bojjhanga.md"
+        },
+        {
+            "id": "brahmavihara",
+            "term": "brahmavihāra",
+            "gloss": "divine abode; sublime attitude (the four immeasurables)",
+            "stage": "specialized",
+            "themes": [
+                "qualities",
+                "meditation"
+            ],
+            "keywords": [
+                "divine abodes",
+                "sublime states",
+                "four immeasurables"
+            ],
+            "related": [
+                "mettā",
+                "karuṇā",
+                "muditā",
+                "upekkhā"
+            ],
+            "file": "terms/brahmavihara.md"
+        },
+        {
+            "id": "buddha",
+            "term": "Buddha",
+            "gloss": "the Awakened One",
+            "stage": "foundational",
+            "themes": [
+                "teaching"
+            ],
+            "keywords": [
+                "buddha",
+                "awakened one",
+                "enlightened one"
+            ],
+            "related": [
+                "Dhamma",
+                "Saṅgha"
+            ],
+            "file": "terms/buddha.md"
+        },
+        {
+            "id": "cetana",
+            "term": "cetanā",
+            "gloss": "intention; volition",
+            "stage": "foundational",
+            "themes": [
+                "ethics",
+                "mind"
+            ],
+            "keywords": [
+                "intention",
+                "volition",
+                "will",
+                "choice"
+            ],
+            "related": [
+                "kamma",
+                "saṅkhāra"
+            ],
+            "file": "terms/cetana.md"
+        },
+        {
+            "id": "cetasika",
+            "term": "cetasika",
+            "gloss": "mental factor; mental concomitant",
+            "stage": "specialized",
+            "themes": [
+                "abhidhamma",
+                "mind"
+            ],
+            "keywords": [
+                "mental factor",
+                "mental factors",
+                "concomitant"
+            ],
+            "related": [
+                "citta",
+                "Abhidhamma"
+            ],
+            "file": "terms/cetasika.md"
+        },
+        {
+            "id": "citta",
+            "term": "citta",
+            "gloss": "mind; heart; state of mind",
+            "stage": "foundational",
+            "themes": [
+                "mind",
+                "meditation"
+            ],
+            "keywords": [
+                "mind",
+                "heart",
+                "consciousness",
+                "state of mind",
+                "foundations of mindfulness"
+            ],
+            "related": [
+                "satipaṭṭhāna",
+                "kāya",
+                "vedanā",
+                "dhamma"
+            ],
+            "file": "terms/citta.md"
+        },
+        {
+            "id": "cuti",
+            "term": "cuti",
+            "gloss": "death; passing away (death consciousness)",
+            "stage": "specialized",
+            "themes": [
+                "abhidhamma"
+            ],
+            "keywords": [
+                "death consciousness",
+                "passing away",
+                "decease"
+            ],
+            "related": [
+                "paṭisandhi",
+                "maraṇa"
+            ],
+            "file": "terms/cuti.md"
+        },
+        {
+            "id": "dana",
+            "term": "dāna",
+            "gloss": "giving; generosity",
+            "stage": "foundational",
+            "themes": [
+                "ethics"
+            ],
+            "keywords": [
+                "giving",
+                "generosity",
+                "donation",
+                "gift",
+                "offering"
+            ],
+            "related": [
+                "puñña",
+                "sīla",
+                "pāramī"
+            ],
+            "file": "terms/dana.md"
+        },
+        {
+            "id": "dhamma",
+            "term": "dhamma / Dhamma",
+            "gloss": "phenomenon; teaching; principle; (Dhamma) the Buddha's teaching, truth",
+            "stage": "foundational",
+            "themes": [
+                "teaching",
+                "meditation"
+            ],
+            "keywords": [
+                "teaching of the Buddha",
+                "reality",
+                "truth",
+                "phenomena",
+                "principle",
+                "foundations of mindfulness"
+            ],
+            "related": [
+                "Buddha",
+                "Saṅgha",
+                "satipaṭṭhāna"
+            ],
+            "file": "terms/dhamma.md"
+        },
+        {
+            "id": "dhatu",
+            "term": "dhātu",
+            "gloss": "element; property",
+            "stage": "specialized",
+            "themes": [
+                "abhidhamma"
+            ],
+            "keywords": [
+                "element",
+                "elements",
+                "four elements",
+                "property"
+            ],
+            "related": [
+                "khandha",
+                "āyatana",
+                "rūpa"
+            ],
+            "file": "terms/dhatu.md"
+        },
+        {
+            "id": "dosa",
+            "term": "dosa",
+            "gloss": "aversion; hatred; anger",
+            "stage": "foundational",
+            "themes": [
+                "defilements"
+            ],
+            "keywords": [
+                "hatred",
+                "aversion",
+                "anger",
+                "ill will"
+            ],
+            "related": [
+                "lobha",
+                "moha"
+            ],
+            "file": "terms/dosa.md"
+        },
+        {
+            "id": "dukkha",
+            "term": "dukkha",
+            "gloss": "suffering; unsatisfactoriness; stress; unreliability",
+            "stage": "foundational",
+            "themes": [
+                "characteristics"
+            ],
+            "keywords": [
+                "suffering",
+                "unsatisfactoriness",
+                "unpleasant",
+                "painful",
+                "stress",
+                "discontent",
+                "unreliability"
+            ],
+            "related": [
+                "anicca",
+                "anattā",
+                "taṇhā",
+                "upādāna",
+                "dukkhasacca"
+            ],
+            "file": "terms/dukkha.md"
+        },
+        {
+            "id": "dukkhasacca",
+            "term": "dukkhasacca",
+            "gloss": "the noble truth of suffering",
+            "stage": "intermediate",
+            "themes": [
+                "truths"
+            ],
+            "keywords": [
+                "first noble truth",
+                "truth of suffering"
+            ],
+            "related": [
+                "dukkha",
+                "ariyasacca"
+            ],
+            "file": "terms/dukkhasacca.md"
+        },
+        {
+            "id": "hiri",
+            "term": "hiri",
+            "gloss": "moral shame; conscience",
+            "stage": "foundational",
+            "themes": [
+                "ethics"
+            ],
+            "keywords": [
+                "shame",
+                "conscience",
+                "self-respect",
+                "moral shame"
+            ],
+            "related": [
+                "ottappa",
+                "sīla"
+            ],
+            "file": "terms/hiri.md"
+        },
+        {
+            "id": "iddhipada",
+            "term": "iddhipāda",
+            "gloss": "basis of success; basis of spiritual power (the four)",
+            "stage": "specialized",
+            "themes": [
+                "qualities"
+            ],
+            "keywords": [
+                "bases of success",
+                "bases of power",
+                "four bases"
+            ],
+            "related": [
+                "viriya",
+                "samādhi"
+            ],
+            "file": "terms/iddhipada.md"
+        },
+        {
+            "id": "indriya",
+            "term": "indriya",
+            "gloss": "faculty (the five spiritual faculties; also the sense faculties)",
+            "stage": "intermediate",
+            "themes": [
+                "qualities"
+            ],
+            "keywords": [
+                "faculty",
+                "faculties",
+                "five faculties",
+                "spiritual faculties"
+            ],
+            "related": [
+                "bala",
+                "saddhā",
+                "viriya",
+                "sati",
+                "samādhi",
+                "paññā"
+            ],
+            "file": "terms/indriya.md"
+        },
+        {
+            "id": "jara",
+            "term": "jarā",
+            "gloss": "ageing; old age; decay",
+            "stage": "intermediate",
+            "themes": [
+                "origination"
+            ],
+            "keywords": [
+                "ageing",
+                "aging",
+                "old age",
+                "decay"
+            ],
+            "related": [
+                "jāti",
+                "maraṇa"
+            ],
+            "file": "terms/jara.md"
+        },
+        {
+            "id": "jati",
+            "term": "jāti",
+            "gloss": "birth",
+            "stage": "intermediate",
+            "themes": [
+                "origination"
+            ],
+            "keywords": [
+                "birth",
+                "rebirth",
+                "arising"
+            ],
+            "related": [
+                "bhava",
+                "jarā",
+                "maraṇa"
+            ],
+            "file": "terms/jati.md"
+        },
+        {
+            "id": "javana",
+            "term": "javana",
+            "gloss": "impulsion; the active phase of a cognitive process",
+            "stage": "specialized",
+            "themes": [
+                "abhidhamma"
+            ],
+            "keywords": [
+                "impulsion",
+                "javana",
+                "cognitive process"
+            ],
+            "related": [
+                "bhavaṅga",
+                "manodvāra"
+            ],
+            "file": "terms/javana.md"
+        },
+        {
+            "id": "jhana",
+            "term": "jhāna",
+            "gloss": "meditative absorption",
+            "stage": "foundational",
+            "themes": [
+                "meditation"
+            ],
+            "keywords": [
+                "absorption",
+                "meditative absorption"
+            ],
+            "related": [
+                "samādhi",
+                "samatha",
+                "rūpāvacara"
+            ],
+            "file": "terms/jhana.md"
+        },
+        {
+            "id": "kalyanamitta",
+            "term": "kalyāṇamitta",
+            "gloss": "good friend; spiritual friend",
+            "stage": "foundational",
+            "themes": [
+                "community"
+            ],
+            "keywords": [
+                "good friend",
+                "spiritual friend",
+                "friend",
+                "teacher",
+                "mentor"
+            ],
+            "related": [
+                "Saṅgha"
+            ],
+            "file": "terms/kalyanamitta.md"
+        },
+        {
+            "id": "kamavacara",
+            "term": "kāmāvacara",
+            "gloss": "belonging to the sensual sphere",
+            "stage": "specialized",
+            "themes": [
+                "planes"
+            ],
+            "keywords": [
+                "sense sphere",
+                "sensual realm",
+                "kama loka"
+            ],
+            "related": [
+                "rūpāvacara",
+                "arūpa",
+                "lokuttara"
+            ],
+            "file": "terms/kamavacara.md"
+        },
+        {
+            "id": "kamma",
+            "term": "kamma",
+            "gloss": "action; intentional action and its results",
+            "stage": "foundational",
+            "themes": [
+                "ethics"
+            ],
+            "keywords": [
+                "karma",
+                "action",
+                "deed",
+                "intention",
+                "cause and effect"
+            ],
+            "related": [
+                "cetanā",
+                "kusala",
+                "akusala",
+                "vipāka"
+            ],
+            "file": "terms/kamma.md"
+        },
+        {
+            "id": "karuna",
+            "term": "karuṇā",
+            "gloss": "compassion",
+            "stage": "intermediate",
+            "themes": [
+                "qualities",
+                "meditation"
+            ],
+            "keywords": [
+                "compassion",
+                "empathy"
+            ],
+            "related": [
+                "mettā",
+                "muditā",
+                "upekkhā",
+                "brahmavihāra"
+            ],
+            "file": "terms/karuna.md"
+        },
+        {
+            "id": "kaya",
+            "term": "kāya",
+            "gloss": "body",
+            "stage": "foundational",
+            "themes": [
+                "meditation"
+            ],
+            "keywords": [
+                "body",
+                "foundations of mindfulness"
+            ],
+            "related": [
+                "satipaṭṭhāna",
+                "vedanā",
+                "citta",
+                "dhamma"
+            ],
+            "file": "terms/kaya.md"
+        },
+        {
+            "id": "khandha",
+            "term": "khandha",
+            "gloss": "aggregate; heap; group (the five aggregates)",
+            "stage": "intermediate",
+            "themes": [
+                "aggregates"
+            ],
+            "keywords": [
+                "aggregate",
+                "aggregates",
+                "five aggregates",
+                "heap"
+            ],
+            "related": [
+                "rūpa",
+                "vedanā",
+                "saññā",
+                "saṅkhāra",
+                "viññāṇa",
+                "upādāna"
+            ],
+            "file": "terms/khandha.md"
+        },
+        {
+            "id": "kusala",
+            "term": "kusala",
+            "gloss": "wholesome; skilful; good",
+            "stage": "foundational",
+            "themes": [
+                "ethics"
+            ],
+            "keywords": [
+                "wholesome",
+                "skilful",
+                "skillful",
+                "good",
+                "beneficial"
+            ],
+            "related": [
+                "akusala",
+                "kamma",
+                "puñña"
+            ],
+            "file": "terms/kusala.md"
+        },
+        {
+            "id": "lobha",
+            "term": "lobha",
+            "gloss": "greed; desire",
+            "stage": "foundational",
+            "themes": [
+                "defilements"
+            ],
+            "keywords": [
+                "greed",
+                "desire",
+                "wanting",
+                "attachment"
+            ],
+            "related": [
+                "dosa",
+                "moha",
+                "rāga",
+                "taṇhā"
+            ],
+            "file": "terms/lobha.md"
+        },
+        {
+            "id": "lokuttara",
+            "term": "lokuttara",
+            "gloss": "supramundane; beyond the world",
+            "stage": "specialized",
+            "themes": [
+                "planes",
+                "awakening"
+            ],
+            "keywords": [
+                "supramundane",
+                "transcendent",
+                "beyond the world"
+            ],
+            "related": [
+                "magga",
+                "phala",
+                "nibbāna"
+            ],
+            "file": "terms/lokuttara.md"
+        },
+        {
+            "id": "magga",
+            "term": "magga",
+            "gloss": "path; the noble path",
+            "stage": "foundational",
+            "themes": [
+                "wisdom",
+                "path"
+            ],
+            "keywords": [
+                "path",
+                "way",
+                "noble path"
+            ],
+            "related": [
+                "phala",
+                "maggasacca"
+            ],
+            "file": "terms/magga.md"
+        },
+        {
+            "id": "maggasacca",
+            "term": "maggasacca",
+            "gloss": "the noble truth of the path leading to the cessation of suffering",
+            "stage": "intermediate",
+            "themes": [
+                "truths",
+                "path"
+            ],
+            "keywords": [
+                "fourth noble truth",
+                "path to the end of suffering"
+            ],
+            "related": [
+                "magga",
+                "sammādiṭṭhi",
+                "ariyasacca"
+            ],
+            "file": "terms/maggasacca.md"
+        },
+        {
+            "id": "mano",
+            "term": "mano",
+            "gloss": "mind; intellect; the mind as the sixth sense",
+            "stage": "foundational",
+            "themes": [
+                "mind"
+            ],
+            "keywords": [
+                "mind",
+                "intellect",
+                "mental faculty",
+                "mind door"
+            ],
+            "related": [
+                "citta",
+                "viññāṇa",
+                "āyatana"
+            ],
+            "file": "terms/mano.md"
+        },
+        {
+            "id": "manodvara",
+            "term": "manodvāra",
+            "gloss": "mind door",
+            "stage": "specialized",
+            "themes": [
+                "abhidhamma",
+                "mind"
+            ],
+            "keywords": [
+                "mind door",
+                "mind-door process"
+            ],
+            "related": [
+                "mano",
+                "javana"
+            ],
+            "file": "terms/manodvara.md"
+        },
+        {
+            "id": "marana",
+            "term": "maraṇa",
+            "gloss": "death; dying",
+            "stage": "intermediate",
+            "themes": [
+                "origination"
+            ],
+            "keywords": [
+                "death",
+                "dying"
+            ],
+            "related": [
+                "jarā",
+                "jāti"
+            ],
+            "file": "terms/marana.md"
+        },
+        {
+            "id": "metta",
+            "term": "mettā",
+            "gloss": "loving-kindness; friendliness; goodwill",
+            "stage": "intermediate",
+            "themes": [
+                "qualities",
+                "meditation"
+            ],
+            "keywords": [
+                "loving-kindness",
+                "goodwill",
+                "friendliness",
+                "love"
+            ],
+            "related": [
+                "karuṇā",
+                "muditā",
+                "upekkhā",
+                "brahmavihāra"
+            ],
+            "file": "terms/metta.md"
+        },
+        {
+            "id": "moha",
+            "term": "moha",
+            "gloss": "delusion; confusion",
+            "stage": "foundational",
+            "themes": [
+                "defilements"
+            ],
+            "keywords": [
+                "delusion",
+                "confusion",
+                "bewilderment"
+            ],
+            "related": [
+                "lobha",
+                "dosa",
+                "avijjā"
+            ],
+            "file": "terms/moha.md"
+        },
+        {
+            "id": "mudita",
+            "term": "muditā",
+            "gloss": "sympathetic joy; appreciative joy",
+            "stage": "intermediate",
+            "themes": [
+                "qualities",
+                "meditation"
+            ],
+            "keywords": [
+                "sympathetic joy",
+                "appreciative joy",
+                "gladness"
+            ],
+            "related": [
+                "mettā",
+                "karuṇā",
+                "upekkhā",
+                "brahmavihāra"
+            ],
+            "file": "terms/mudita.md"
+        },
+        {
+            "id": "namarupa",
+            "term": "nāmarūpa",
+            "gloss": "name-and-form; mentality-materiality",
+            "stage": "intermediate",
+            "themes": [
+                "origination"
+            ],
+            "keywords": [
+                "name and form",
+                "mind and matter",
+                "mentality-materiality"
+            ],
+            "related": [
+                "viññāṇa",
+                "saḷāyatana",
+                "rūpa"
+            ],
+            "file": "terms/namarupa.md"
+        },
+        {
+            "id": "nana",
+            "term": "ñāṇa",
+            "gloss": "knowledge; knowing; insight",
+            "stage": "foundational",
+            "themes": [
+                "wisdom"
+            ],
+            "keywords": [
+                "knowledge",
+                "knowing",
+                "insight knowledge"
+            ],
+            "related": [
+                "paññā",
+                "vijjā",
+                "vipassanā"
+            ],
+            "file": "terms/nana.md"
+        },
+        {
+            "id": "nekkhamma",
+            "term": "nekkhamma",
+            "gloss": "renunciation; letting go of sensual pleasures",
+            "stage": "intermediate",
+            "themes": [
+                "qualities"
+            ],
+            "keywords": [
+                "renunciation",
+                "letting go",
+                "giving up"
+            ],
+            "related": [
+                "sammāsaṅkappa",
+                "pāramī"
+            ],
+            "file": "terms/nekkhamma.md"
+        },
+        {
+            "id": "nibbana",
+            "term": "nibbāna",
+            "gloss": "extinguishing; unbinding; the final goal",
+            "stage": "foundational",
+            "themes": [
+                "wisdom"
+            ],
+            "keywords": [
+                "nirvana",
+                "liberation",
+                "extinguishing",
+                "unbinding",
+                "freedom",
+                "cessation"
+            ],
+            "related": [
+                "vimutti",
+                "nirodhasacca",
+                "bodhi"
+            ],
+            "file": "terms/nibbana.md"
+        },
+        {
+            "id": "nirodhasacca",
+            "term": "nirodhasacca",
+            "gloss": "the noble truth of the cessation of suffering",
+            "stage": "intermediate",
+            "themes": [
+                "truths"
+            ],
+            "keywords": [
+                "third noble truth",
+                "cessation of suffering"
+            ],
+            "related": [
+                "nibbāna",
+                "ariyasacca"
+            ],
+            "file": "terms/nirodhasacca.md"
+        },
+        {
+            "id": "nivarana",
+            "term": "nīvaraṇa",
+            "gloss": "hindrance (the five hindrances)",
+            "stage": "intermediate",
+            "themes": [
+                "meditation",
+                "qualities"
+            ],
+            "keywords": [
+                "hindrance",
+                "hindrances",
+                "five hindrances",
+                "obstacles"
+            ],
+            "related": [
+                "samādhi",
+                "jhāna",
+                "bojjhaṅga"
+            ],
+            "file": "terms/nivarana.md"
+        },
+        {
+            "id": "ottappa",
+            "term": "ottappa",
+            "gloss": "moral dread; fear of wrongdoing",
+            "stage": "foundational",
+            "themes": [
+                "ethics"
+            ],
+            "keywords": [
+                "moral dread",
+                "fear of wrongdoing",
+                "concern for consequences"
+            ],
+            "related": [
+                "hiri",
+                "sīla"
+            ],
+            "file": "terms/ottappa.md"
+        },
+        {
+            "id": "panna",
+            "term": "paññā",
+            "gloss": "wisdom; understanding; discernment; knowing thoroughly",
+            "stage": "foundational",
+            "themes": [
+                "wisdom",
+                "meditation"
+            ],
+            "keywords": [
+                "wisdom",
+                "understanding",
+                "discernment",
+                "insight",
+                "clear knowing"
+            ],
+            "related": [
+                "ñāṇa",
+                "vijjā",
+                "vipassanā"
+            ],
+            "file": "terms/panna.md"
+        },
+        {
+            "id": "parami",
+            "term": "pāramī",
+            "gloss": "perfection (the ten perfections)",
+            "stage": "intermediate",
+            "themes": [
+                "qualities"
+            ],
+            "keywords": [
+                "perfection",
+                "perfections",
+                "paramis"
+            ],
+            "related": [
+                "dāna",
+                "sīla",
+                "nekkhamma",
+                "paññā",
+                "viriya"
+            ],
+            "file": "terms/parami.md"
+        },
+        {
+            "id": "paticcasamuppada",
+            "term": "paṭiccasamuppāda",
+            "gloss": "dependent origination; conditioned arising",
+            "stage": "intermediate",
+            "themes": [
+                "origination"
+            ],
+            "keywords": [
+                "dependent origination",
+                "dependent arising",
+                "conditioned genesis",
+                "twelve links"
+            ],
+            "related": [
+                "avijjā",
+                "saṅkhāra",
+                "taṇhā",
+                "upādāna"
+            ],
+            "file": "terms/paticcasamuppada.md"
+        },
+        {
+            "id": "patisandhi",
+            "term": "paṭisandhi",
+            "gloss": "rebirth-linking (consciousness)",
+            "stage": "specialized",
+            "themes": [
+                "abhidhamma"
+            ],
+            "keywords": [
+                "rebirth-linking",
+                "relinking",
+                "conception"
+            ],
+            "related": [
+                "cuti",
+                "bhavaṅga",
+                "jāti"
+            ],
+            "file": "terms/patisandhi.md"
+        },
+        {
+            "id": "phala",
+            "term": "phala",
+            "gloss": "fruit; fruition (of the path)",
+            "stage": "foundational",
+            "themes": [
+                "wisdom",
+                "awakening"
+            ],
+            "keywords": [
+                "fruit",
+                "fruition",
+                "result"
+            ],
+            "related": [
+                "magga"
+            ],
+            "file": "terms/phala.md"
+        },
+        {
+            "id": "phassa",
+            "term": "phassa",
+            "gloss": "contact: the meeting of sense base, object and consciousness",
+            "stage": "foundational",
+            "themes": [
+                "mind",
+                "origination"
+            ],
+            "keywords": [
+                "contact",
+                "sense contact",
+                "impression"
+            ],
+            "related": [
+                "vedanā",
+                "saḷāyatana",
+                "paṭiccasamuppāda"
+            ],
+            "file": "terms/phassa.md"
+        },
+        {
+            "id": "piti",
+            "term": "pīti",
+            "gloss": "rapture; joy; zest",
+            "stage": "intermediate",
+            "themes": [
+                "meditation",
+                "qualities"
+            ],
+            "keywords": [
+                "rapture",
+                "joy",
+                "zest",
+                "delight"
+            ],
+            "related": [
+                "sukha",
+                "jhāna",
+                "bojjhaṅga"
+            ],
+            "file": "terms/piti.md"
+        },
+        {
+            "id": "punna",
+            "term": "puñña",
+            "gloss": "merit; goodness; meritorious deed",
+            "stage": "foundational",
+            "themes": [
+                "ethics"
+            ],
+            "keywords": [
+                "merit",
+                "goodness",
+                "good deeds"
+            ],
+            "related": [
+                "kusala",
+                "dāna",
+                "sīla"
+            ],
+            "file": "terms/punna.md"
+        },
+        {
+            "id": "raga",
+            "term": "rāga",
+            "gloss": "passion; lust",
+            "stage": "foundational",
+            "themes": [
+                "defilements"
+            ],
+            "keywords": [
+                "lust",
+                "passion",
+                "attachment"
+            ],
+            "related": [
+                "lobha",
+                "taṇhā"
+            ],
+            "file": "terms/raga.md"
+        },
+        {
+            "id": "rupa",
+            "term": "rūpa",
+            "gloss": "form; matter; materiality; visible object",
+            "stage": "intermediate",
+            "themes": [
+                "aggregates"
+            ],
+            "keywords": [
+                "form",
+                "matter",
+                "materiality",
+                "body",
+                "visible form"
+            ],
+            "related": [
+                "khandha",
+                "nāmarūpa",
+                "kāya"
+            ],
+            "file": "terms/rupa.md"
+        },
+        {
+            "id": "rupavacara",
+            "term": "rūpāvacara",
+            "gloss": "belonging to the fine-material sphere",
+            "stage": "specialized",
+            "themes": [
+                "planes"
+            ],
+            "keywords": [
+                "fine-material sphere",
+                "form realm",
+                "rupa loka"
+            ],
+            "related": [
+                "kāmāvacara",
+                "arūpa",
+                "jhāna"
+            ],
+            "file": "terms/rupavacara.md"
+        },
+        {
+            "id": "saddha",
+            "term": "saddhā",
+            "gloss": "faith; confidence; trust",
+            "stage": "foundational",
+            "themes": [
+                "qualities"
+            ],
+            "keywords": [
+                "faith",
+                "confidence",
+                "trust",
+                "conviction"
+            ],
+            "related": [
+                "indriya",
+                "bala"
+            ],
+            "file": "terms/saddha.md"
+        },
+        {
+            "id": "sadhu",
+            "term": "sādhu",
+            "gloss": "good; well; well done (expression of approval)",
+            "stage": "foundational",
+            "themes": [
+                "everyday"
+            ],
+            "keywords": [
+                "well",
+                "good",
+                "approval",
+                "well done",
+                "excellent"
+            ],
+            "related": [
+                "sotthi"
+            ],
+            "file": "terms/sadhu.md"
+        },
+        {
+            "id": "sakadagami",
+            "term": "sakadāgāmī",
+            "gloss": "once-returner; the second stage of awakening",
+            "stage": "specialized",
+            "themes": [
+                "awakening"
+            ],
+            "keywords": [
+                "once-returner",
+                "second stage"
+            ],
+            "related": [
+                "sotāpatti",
+                "anāgāmī"
+            ],
+            "file": "terms/sakadagami.md"
+        },
+        {
+            "id": "salayatana",
+            "term": "saḷāyatana",
+            "gloss": "the six sense bases",
+            "stage": "intermediate",
+            "themes": [
+                "origination"
+            ],
+            "keywords": [
+                "six sense bases",
+                "six senses",
+                "sense spheres"
+            ],
+            "related": [
+                "āyatana",
+                "phassa",
+                "nāmarūpa"
+            ],
+            "file": "terms/salayatana.md"
+        },
+        {
+            "id": "samadhi",
+            "term": "samādhi",
+            "gloss": "concentration; collectedness; stillness of mind",
+            "stage": "foundational",
+            "themes": [
+                "meditation",
+                "path"
+            ],
+            "keywords": [
+                "concentration",
+                "collectedness",
+                "focus",
+                "one-pointedness"
+            ],
+            "related": [
+                "jhāna",
+                "samatha",
+                "sammāsamādhi"
+            ],
+            "file": "terms/samadhi.md"
+        },
+        {
+            "id": "samatha",
+            "term": "samatha",
+            "gloss": "calm; tranquillity; serenity meditation",
+            "stage": "foundational",
+            "themes": [
+                "meditation"
+            ],
+            "keywords": [
+                "calm",
+                "tranquillity",
+                "serenity",
+                "concentration meditation"
+            ],
+            "related": [
+                "vipassanā",
+                "samādhi",
+                "jhāna"
+            ],
+            "file": "terms/samatha.md"
+        },
+        {
+            "id": "sammaajiva",
+            "term": "sammāājīva",
+            "gloss": "right livelihood",
+            "stage": "intermediate",
+            "themes": [
+                "path",
+                "ethics"
+            ],
+            "keywords": [
+                "right livelihood",
+                "eightfold path"
+            ],
+            "related": [
+                "sammākammanta",
+                "sīla"
+            ],
+            "file": "terms/sammaajiva.md"
+        },
+        {
+            "id": "sammaditthi",
+            "term": "sammādiṭṭhi",
+            "gloss": "right view; right understanding",
+            "stage": "intermediate",
+            "themes": [
+                "path"
+            ],
+            "keywords": [
+                "right view",
+                "right understanding",
+                "eightfold path"
+            ],
+            "related": [
+                "sammāsaṅkappa",
+                "paññā",
+                "ariyasacca"
+            ],
+            "file": "terms/sammaditthi.md"
+        },
+        {
+            "id": "sammakammanta",
+            "term": "sammākammanta",
+            "gloss": "right action",
+            "stage": "intermediate",
+            "themes": [
+                "path",
+                "ethics"
+            ],
+            "keywords": [
+                "right action",
+                "right conduct",
+                "eightfold path"
+            ],
+            "related": [
+                "sammāvācā",
+                "sammāājīva",
+                "sīla"
+            ],
+            "file": "terms/sammakammanta.md"
+        },
+        {
+            "id": "sammasamadhi",
+            "term": "sammāsamādhi",
+            "gloss": "right concentration",
+            "stage": "intermediate",
+            "themes": [
+                "path",
+                "meditation"
+            ],
+            "keywords": [
+                "right concentration",
+                "eightfold path"
+            ],
+            "related": [
+                "samādhi",
+                "jhāna",
+                "sammāsati"
+            ],
+            "file": "terms/sammasamadhi.md"
+        },
+        {
+            "id": "sammasankappa",
+            "term": "sammāsaṅkappa",
+            "gloss": "right intention; right thought",
+            "stage": "intermediate",
+            "themes": [
+                "path"
+            ],
+            "keywords": [
+                "right intention",
+                "right thought",
+                "right resolve",
+                "eightfold path"
+            ],
+            "related": [
+                "sammādiṭṭhi",
+                "nekkhamma"
+            ],
+            "file": "terms/sammasankappa.md"
+        },
+        {
+            "id": "sammasati",
+            "term": "sammāsati",
+            "gloss": "right mindfulness",
+            "stage": "intermediate",
+            "themes": [
+                "path",
+                "meditation"
+            ],
+            "keywords": [
+                "right mindfulness",
+                "eightfold path"
+            ],
+            "related": [
+                "sati",
+                "satipaṭṭhāna",
+                "sammāsamādhi"
+            ],
+            "file": "terms/sammasati.md"
+        },
+        {
+            "id": "sammavaca",
+            "term": "sammāvācā",
+            "gloss": "right speech",
+            "stage": "intermediate",
+            "themes": [
+                "path",
+                "ethics"
+            ],
+            "keywords": [
+                "right speech",
+                "eightfold path"
+            ],
+            "related": [
+                "sammākammanta",
+                "sīla"
+            ],
+            "file": "terms/sammavaca.md"
+        },
+        {
+            "id": "sammavayama",
+            "term": "sammāvāyāma",
+            "gloss": "right effort",
+            "stage": "intermediate",
+            "themes": [
+                "path"
+            ],
+            "keywords": [
+                "right effort",
+                "eightfold path"
+            ],
+            "related": [
+                "viriya",
+                "sammāsati"
+            ],
+            "file": "terms/sammavayama.md"
+        },
+        {
+            "id": "sampajanna",
+            "term": "sampajañña",
+            "gloss": "clear comprehension; full awareness",
+            "stage": "foundational",
+            "themes": [
+                "meditation"
+            ],
+            "keywords": [
+                "clear comprehension",
+                "full awareness",
+                "alertness"
+            ],
+            "related": [
+                "sati",
+                "satipaṭṭhāna"
+            ],
+            "file": "terms/sampajanna.md"
+        },
+        {
+            "id": "samudayasacca",
+            "term": "samudayasacca",
+            "gloss": "the noble truth of the origin of suffering",
+            "stage": "intermediate",
+            "themes": [
+                "truths"
+            ],
+            "keywords": [
+                "second noble truth",
+                "origin of suffering",
+                "cause of suffering"
+            ],
+            "related": [
+                "taṇhā",
+                "ariyasacca"
+            ],
+            "file": "terms/samudayasacca.md"
+        },
+        {
+            "id": "sangha",
+            "term": "Saṅgha",
+            "gloss": "community of disciples; monastic community",
+            "stage": "foundational",
+            "themes": [
+                "teaching",
+                "community"
+            ],
+            "keywords": [
+                "sangha",
+                "community",
+                "noble disciples",
+                "monastic community"
+            ],
+            "related": [
+                "Buddha",
+                "Dhamma",
+                "bhikkhu",
+                "bhikkhunī"
+            ],
+            "file": "terms/sangha.md"
+        },
+        {
+            "id": "sankhara",
+            "term": "saṅkhāra",
+            "gloss": "formations; volitional formations; conditioned things",
+            "stage": "foundational",
+            "themes": [
+                "mind",
+                "aggregates",
+                "origination"
+            ],
+            "keywords": [
+                "formations",
+                "fabrications",
+                "volitional activities",
+                "mental formations",
+                "conditioned phenomena"
+            ],
+            "related": [
+                "khandha",
+                "cetanā",
+                "avijjā",
+                "paṭiccasamuppāda"
+            ],
+            "file": "terms/sankhara.md"
+        },
+        {
+            "id": "sanna",
+            "term": "saññā",
+            "gloss": "perception; recognition; noting",
+            "stage": "foundational",
+            "themes": [
+                "mind",
+                "aggregates"
+            ],
+            "keywords": [
+                "perception",
+                "recognition",
+                "memory",
+                "labelling"
+            ],
+            "related": [
+                "vedanā",
+                "saṅkhāra",
+                "khandha"
+            ],
+            "file": "terms/sanna.md"
+        },
+        {
+            "id": "sati",
+            "term": "sati",
+            "gloss": "mindfulness; remembering",
+            "stage": "foundational",
+            "themes": [
+                "meditation"
+            ],
+            "keywords": [
+                "mindfulness",
+                "to remember",
+                "recollection",
+                "foundations of mindfulness"
+            ],
+            "related": [
+                "satipaṭṭhāna",
+                "vipassanā",
+                "sampajañña"
+            ],
+            "file": "terms/sati.md"
+        },
+        {
+            "id": "satipatthana",
+            "term": "satipaṭṭhāna",
+            "gloss": "establishment of mindfulness; foundations of mindfulness",
+            "stage": "foundational",
+            "themes": [
+                "meditation"
+            ],
+            "keywords": [
+                "mindfulness",
+                "foundations of mindfulness",
+                "four foundations",
+                "practice"
+            ],
+            "related": [
+                "sati",
+                "kāya",
+                "vedanā",
+                "citta",
+                "dhamma"
+            ],
+            "file": "terms/satipatthana.md"
+        },
+        {
+            "id": "sila",
+            "term": "sīla",
+            "gloss": "virtue; morality; ethical conduct; precepts",
+            "stage": "foundational",
+            "themes": [
+                "ethics"
+            ],
+            "keywords": [
+                "virtue",
+                "morality",
+                "ethics",
+                "precepts",
+                "moral conduct"
+            ],
+            "related": [
+                "samādhi",
+                "paññā",
+                "cetanā"
+            ],
+            "file": "terms/sila.md"
+        },
+        {
+            "id": "sotapatti",
+            "term": "sotāpatti",
+            "gloss": "stream-entry; the first stage of awakening",
+            "stage": "specialized",
+            "themes": [
+                "awakening"
+            ],
+            "keywords": [
+                "stream-entry",
+                "stream entry",
+                "sotapanna",
+                "first stage"
+            ],
+            "related": [
+                "sakadāgāmī",
+                "ariya"
+            ],
+            "file": "terms/sotapatti.md"
+        },
+        {
+            "id": "sotthi",
+            "term": "sotthi",
+            "gloss": "well-being; safety; blessing",
+            "stage": "foundational",
+            "themes": [
+                "everyday"
+            ],
+            "keywords": [
+                "good",
+                "well",
+                "salutation",
+                "well-being",
+                "blessing"
+            ],
+            "related": [
+                "sādhu"
+            ],
+            "file": "terms/sotthi.md"
+        },
+        {
+            "id": "sukha",
+            "term": "sukha",
+            "gloss": "happiness; pleasure; pleasantness; ease; well-being",
+            "stage": "foundational",
+            "themes": [
+                "mind",
+                "meditation"
+            ],
+            "keywords": [
+                "happiness",
+                "pleasure",
+                "pleasant",
+                "ease",
+                "well-being",
+                "comfort"
+            ],
+            "related": [
+                "dukkha",
+                "vedanā",
+                "samādhi",
+                "pīti"
+            ],
+            "file": "terms/sukha.md"
+        },
+        {
+            "id": "sutta",
+            "term": "sutta",
+            "gloss": "discourse",
+            "stage": "foundational",
+            "themes": [
+                "teaching"
+            ],
+            "keywords": [
+                "discourse",
+                "sutra"
+            ],
+            "related": [
+                "Tipiṭaka",
+                "Vinaya",
+                "Abhidhamma",
+                "Dhamma"
+            ],
+            "file": "terms/sutta.md"
+        },
+        {
+            "id": "tanha",
+            "term": "taṇhā",
+            "gloss": "craving; thirst",
+            "stage": "foundational",
+            "themes": [
+                "defilements",
+                "truths",
+                "origination"
+            ],
+            "keywords": [
+                "craving",
+                "thirst",
+                "desire"
+            ],
+            "related": [
+                "upādāna",
+                "dukkha",
+                "samudayasacca"
+            ],
+            "file": "terms/tanha.md"
+        },
+        {
+            "id": "tilakkhana",
+            "term": "tilakkhaṇa",
+            "gloss": "the three characteristics: impermanence, unsatisfactoriness, not-self",
+            "stage": "foundational",
+            "themes": [
+                "characteristics"
+            ],
+            "keywords": [
+                "three characteristics",
+                "three marks of existence",
+                "three signs"
+            ],
+            "related": [
+                "anicca",
+                "dukkha",
+                "anattā"
+            ],
+            "file": "terms/tilakkhana.md"
+        },
+        {
+            "id": "tipitaka",
+            "term": "Tipiṭaka",
+            "gloss": "the three baskets; the Pāḷi Canon",
+            "stage": "intermediate",
+            "themes": [
+                "teaching"
+            ],
+            "keywords": [
+                "tipitaka",
+                "pali canon",
+                "scriptures",
+                "three baskets"
+            ],
+            "related": [
+                "sutta",
+                "Vinaya",
+                "Abhidhamma",
+                "Dhamma"
+            ],
+            "file": "terms/tipitaka.md"
+        },
+        {
+            "id": "upadana",
+            "term": "upādāna",
+            "gloss": "clinging; grasping; fuel",
+            "stage": "foundational",
+            "themes": [
+                "defilements",
+                "origination"
+            ],
+            "keywords": [
+                "clinging",
+                "grasping",
+                "attachment",
+                "fuel"
+            ],
+            "related": [
+                "taṇhā",
+                "khandha",
+                "bhava"
+            ],
+            "file": "terms/upadana.md"
+        },
+        {
+            "id": "upasaka",
+            "term": "upāsaka",
+            "gloss": "male lay follower",
+            "stage": "foundational",
+            "themes": [
+                "community"
+            ],
+            "keywords": [
+                "lay follower",
+                "lay disciple",
+                "layman"
+            ],
+            "related": [
+                "upāsikā",
+                "Saṅgha"
+            ],
+            "file": "terms/upasaka.md"
+        },
+        {
+            "id": "upasika",
+            "term": "upāsikā",
+            "gloss": "female lay follower",
+            "stage": "foundational",
+            "themes": [
+                "community"
+            ],
+            "keywords": [
+                "lay follower",
+                "lay disciple",
+                "laywoman"
+            ],
+            "related": [
+                "upāsaka",
+                "Saṅgha"
+            ],
+            "file": "terms/upasika.md"
+        },
+        {
+            "id": "upekkha",
+            "term": "upekkhā",
+            "gloss": "equanimity; even-mindedness",
+            "stage": "intermediate",
+            "themes": [
+                "qualities",
+                "meditation"
+            ],
+            "keywords": [
+                "equanimity",
+                "even-mindedness",
+                "balance",
+                "neutrality"
+            ],
+            "related": [
+                "mettā",
+                "karuṇā",
+                "muditā",
+                "bojjhaṅga"
+            ],
+            "file": "terms/upekkha.md"
+        },
+        {
+            "id": "vedana",
+            "term": "vedanā",
+            "gloss": "feeling; sensation (pleasant, unpleasant or neutral)",
+            "stage": "foundational",
+            "themes": [
+                "mind",
+                "meditation",
+                "aggregates"
+            ],
+            "keywords": [
+                "feeling",
+                "feelings",
+                "sensation",
+                "foundations of mindfulness"
+            ],
+            "related": [
+                "satipaṭṭhāna",
+                "sukha",
+                "dukkha"
+            ],
+            "file": "terms/vedana.md"
+        },
+        {
+            "id": "vijja",
+            "term": "vijjā",
+            "gloss": "true knowledge; clear knowing",
+            "stage": "foundational",
+            "themes": [
+                "wisdom"
+            ],
+            "keywords": [
+                "knowledge",
+                "true knowledge",
+                "clear knowing"
+            ],
+            "related": [
+                "avijjā",
+                "paññā",
+                "vimutti"
+            ],
+            "file": "terms/vijja.md"
+        },
+        {
+            "id": "vimutti",
+            "term": "vimutti",
+            "gloss": "liberation; release; freedom",
+            "stage": "foundational",
+            "themes": [
+                "wisdom"
+            ],
+            "keywords": [
+                "liberation",
+                "release",
+                "freedom",
+                "deliverance"
+            ],
+            "related": [
+                "nibbāna",
+                "vijjā"
+            ],
+            "file": "terms/vimutti.md"
+        },
+        {
+            "id": "vinaya",
+            "term": "Vinaya",
+            "gloss": "monastic discipline; the first basket of the Tipiṭaka",
+            "stage": "intermediate",
+            "themes": [
+                "teaching",
+                "community"
+            ],
+            "keywords": [
+                "discipline",
+                "monastic rules",
+                "vinaya pitaka"
+            ],
+            "related": [
+                "Tipiṭaka",
+                "bhikkhu",
+                "bhikkhunī"
+            ],
+            "file": "terms/vinaya.md"
+        },
+        {
+            "id": "vinnana",
+            "term": "viññāṇa",
+            "gloss": "consciousness; cognizance",
+            "stage": "foundational",
+            "themes": [
+                "mind",
+                "aggregates"
+            ],
+            "keywords": [
+                "consciousness",
+                "cognition",
+                "awareness of an object"
+            ],
+            "related": [
+                "khandha",
+                "nāmarūpa",
+                "citta",
+                "mano"
+            ],
+            "file": "terms/vinnana.md"
+        },
+        {
+            "id": "vipaka",
+            "term": "vipāka",
+            "gloss": "result; ripening (of kamma)",
+            "stage": "intermediate",
+            "themes": [
+                "ethics"
+            ],
+            "keywords": [
+                "result",
+                "ripening",
+                "consequence",
+                "fruit of action"
+            ],
+            "related": [
+                "kamma"
+            ],
+            "file": "terms/vipaka.md"
+        },
+        {
+            "id": "vipassana",
+            "term": "vipassanā",
+            "gloss": "insight; seeing clearly",
+            "stage": "foundational",
+            "themes": [
+                "meditation",
+                "wisdom"
+            ],
+            "keywords": [
+                "insight",
+                "seeing clearly",
+                "insight meditation",
+                "practice"
+            ],
+            "related": [
+                "sati",
+                "paññā",
+                "anicca",
+                "dukkha",
+                "anattā"
+            ],
+            "file": "terms/vipassana.md"
+        },
+        {
+            "id": "viriya",
+            "term": "viriya",
+            "gloss": "effort; energy; persistence",
+            "stage": "foundational",
+            "themes": [
+                "qualities",
+                "meditation"
+            ],
+            "keywords": [
+                "effort",
+                "energy",
+                "persistence",
+                "diligence"
+            ],
+            "related": [
+                "sammāvāyāma",
+                "indriya",
+                "bala"
+            ],
+            "file": "terms/viriya.md"
+        }
+    ]
+}

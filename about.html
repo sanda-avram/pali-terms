@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About · Pāḷi Terms</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/theme.js"></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrap">
+            <a class="brand" href="index.html">Pāḷi Terms</a>
+            <nav class="site-nav">
+                <a href="index.html">Terms</a>
+                <a href="about.html" aria-current="page">About</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="prose">
+        <h1>About this glossary</h1>
+
+        <p>
+            A list of Pāḷi terms as they appear in the Tipiṭaka, with English keywords
+            and short, practice-oriented explanations. It was inspired by Pāḷi study with
+            Yuttadhammo Bhikkhu and aims at simplicity, clarity and fidelity to the sources.
+            It does not try to replace a full dictionary; for lexical detail, see the
+            <a href="https://www.digitalpalireader.online/" target="_blank" rel="noopener">Digital Pāḷi Reader</a>.
+        </p>
+
+        <h2>Stages</h2>
+        <p>The stage says how deep into study a term usually appears, not how important it is.</p>
+        <ul>
+            <li><strong>Foundational</strong>: core words met from the very beginning of study and practice.</li>
+            <li><strong>Intermediate</strong>: terms from the grouped teachings, such as the Four Noble Truths, the Eightfold Path, the aggregates and dependent origination.</li>
+            <li><strong>Specialized</strong>: technical terms, mostly from the Abhidhamma and the commentaries.</li>
+        </ul>
+
+        <h2>Themes</h2>
+        <p>
+            Themes group terms by what they are about, for example meditation practice,
+            ethics &amp; action, the Four Noble Truths, the Noble Eightfold Path, the five aggregates
+            or dependent origination. A term can belong to more than one theme.
+            The full list is at the top of <code>data/terms.json</code>.
+        </p>
+
+        <h2>Searching and typing diacritics</h2>
+        <p>
+            Terms are shown with standard diacritics (ā ī ū ṅ ñ ṭ ḍ ṇ ḷ ṃ).
+            You do not need them to search: <code>panna</code>, <code>pa~n~naa</code>
+            and <code>paññā</code> all find paññā. The ASCII notation is:
+        </p>
+        <table>
+            <tr><th>Type</th><th>Gives</th></tr>
+            <tr><td><code>aa ii uu</code></td><td>ā ī ū</td></tr>
+            <tr><td><code>"n</code></td><td>ṅ</td></tr>
+            <tr><td><code>~n</code></td><td>ñ</td></tr>
+            <tr><td><code>.t .d .n</code></td><td>ṭ ḍ ṇ</td></tr>
+            <tr><td><code>.l .m</code></td><td>ḷ ṃ</td></tr>
+        </table>
+
+        <h2>Contributing</h2>
+        <p>
+            Corrections and new terms are welcome. Each term has one entry in
+            <code>data/terms.json</code> and, optionally, a Markdown file in <code>terms/</code>.
+            See <code>CONTRIBUTING.md</code> in the repository.
+        </p>
+
+        <p><em>Offered as a small act of service (dāna). May it be of benefit.</em></p>
+    </main>
+</body>
+</html>

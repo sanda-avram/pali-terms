@@ -1,39 +1,76 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <title>Pāli Terms</title>
-  <style>
-    body {
-      font-family: system-ui, sans-serif;
-      max-width: 700px;
-      margin: 3rem auto;
-      line-height: 1.6;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pāḷi Terms</title>
+    <meta name="description" content="A practice-oriented glossary of Pāḷi terms from the Tipiṭaka.">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/theme.js"></script>
 </head>
+
 <body>
+    <header class="site-header">
+        <div class="wrap">
+            <a class="brand" href="index.html">Pāḷi Terms</a>
+            <nav class="site-nav">
+                <a href="index.html" aria-current="page">Terms</a>
+                <a href="about.html">About</a>
+            </nav>
+        </div>
+    </header>
 
-<h1>Pāli Terms</h1>
+    <main class="wrap">
+        <section class="intro">
+            <p>
+                Pāḷi terms from the Tipiṭaka, with short, practice-oriented explanations.
+                Search in Pāḷi or English; diacritics are optional.
+            </p>
+        </section>
 
-<p>
-A simple, community-maintained collection of Pāḷi terms from the Tipiṭaka,
-intended to support study and practice.
-</p>
+        <section class="controls" aria-label="Search and filters">
+            <div class="search-box">
+                <input
+                    type="search"
+                    id="search"
+                    aria-label="Search terms"
+                    placeholder="Search, e.g. panna, mindfulness, suffering…   (press / to focus)"
+                    autocomplete="off"
+                    spellcheck="false"
+                >
+            </div>
 
-<p>
-This project emphasizes clarity, simplicity, and closeness to the original texts.
-</p>
+            <div class="filter-row">
+                <div class="filter-group">
+                    <span class="filter-label">Stage</span>
+                    <span id="stage-filter" class="filter-group"></span>
+                </div>
+                <div class="filter-group">
+                    <label class="filter-label" for="theme-filter">Theme</label>
+                    <select id="theme-filter" class="chip"></select>
+                </div>
+                <div class="filter-group">
+                    <label class="filter-label" for="group-by">Group by</label>
+                    <select id="group-by" class="chip"></select>
+                </div>
+            </div>
 
-<p>
-👉 <a href="https://github.com/sanda-avram/pali-terms">
-View the project on GitHub
-</a>
-</p>
+            <p id="result-count" class="result-count"></p>
+        </section>
 
-<h2>👉 <a href="https://sanda-avram.github.io/pali-terms/site/">
-View the list of Pāḷi terms
-</a></h2>
+        <section id="term-list">
+            <p class="empty">Loading terms…</p>
+        </section>
+    </main>
 
+    <footer class="site-footer">
+        <div class="wrap">
+            Offered as dāna to students and practitioners of the Buddha's teaching.
+            <a href="about.html">About this glossary</a>
+        </div>
+    </footer>
+
+    <script src="js/common.js"></script>
+    <script src="js/search.js"></script>
 </body>
 </html>
