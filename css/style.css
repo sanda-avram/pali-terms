@@ -424,6 +424,9 @@ a.badge:hover { color: var(--accent); }
 @media (max-width: 600px) {
     body { font-size: 16px; }
     .term-head h1 { font-size: 2.1rem; }
+    .brand { font-size: 1.25rem; white-space: nowrap; }
+    .site-nav a { margin-left: 12px; }
+    .theme-toggle { margin-left: 12px; }
     .filter-row { gap: 8px; }
 }
 

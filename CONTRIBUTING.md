@@ -57,6 +57,56 @@ What it means in practice.
 
 To link to another term inside the text, write `[sati](term.html?id=sati)`.
 
+## Adding a video
+
+Most talks by Yuttadhammo Bhikkhu are also on the [Sirimangalo podcast site](https://podcast.sirimangalo.org/), with an automatic transcript. The site loads that transcript by the YouTube video id (the part after `watch?v=`), so nothing has to be copied. Add an entry to the `videos` list in [data/videos.json](data/videos.json); only `id` and `title` are required:
+
+```json
+{
+    "id": "ih0moT0bvgM",
+    "title": "Buddhist Explanation of Karma",
+    "teacher": "Yuttadhammo Bhikkhu",
+    "date": "2013-02-02",
+    "duration": "49:12",
+    "summary": "One or two sentences.",
+    "terms": [{ "id": "kamma" }, { "id": "cetana", "at": "4:11", "about": "Why intention is what counts." }],
+    "chapters": [{ "at": "1:15", "title": "Where the word karma comes from" }],
+    "corrections": [["ahosikam", "ahosi-kamma"]],
+    "words": [{ "at": "25:10", "pali": "garuka-kamma", "english": "weighty kamma", "note": "Short explanation." }]
+}
+```
+
+| Field | Meaning |
+|---|---|
+| `terms` | The glossary terms this talk explains. The video then appears on the page of each term. With `at`, it opens at that moment; `about` says what is explained there |
+| `chapters` | Headings, in order of time |
+| `corrections` | Words the automatic transcript got wrong: first as written there, then the right form |
+| `words` | Explanations shown in a box at that moment of the talk, in order of time |
+| `transcript` | Only if the podcast site has no transcript: your own file, for example `transcripts/ID.txt` or `transcripts/ID.srt` |
+
+### Only some parts of a talk
+
+If only some parts of a talk are about a term, list them as `parts` instead of `at`. The term page then links to those parts, and the video page shows the transcript of those parts only:
+
+```json
+{
+    "id": "citta",
+    "about": "What this talk says about citta.",
+    "parts": [
+        { "from": "3:26", "to": "3:58", "title": "Pronunciation" },
+        { "from": "27:21", "to": "29:16", "title": "Explanation", "about": "A short summary, if you like." }
+    ]
+}
+```
+
+### A transcript from YouTube
+
+If a talk is not on the podcast site, open it on YouTube, click **...more** under the video and then **Show transcript**. Select the lines you need, with their times, copy them, and paste them into `transcripts/ID.txt`. You can paste the whole transcript: the page picks the right parts by their times.
+
+### Words
+
+Words that are in the glossary are underlined in the transcript automatically. The `spoken` list at the top of the file says which English or Sanskrit forms belong to which term, for example `karma` to `kamma`.
+
 ## Typing diacritics
 
 If you cannot type diacritics, write `aa ii uu "n ~n .t .d .n .l .m` and they will be converted during review. Search on the site accepts both forms.

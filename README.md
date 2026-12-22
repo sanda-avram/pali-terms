@@ -20,13 +20,19 @@ The site is plain HTML, CSS and JavaScript. There is no build step: edit a file,
 ```
 index.html          list of terms: search, filter by stage and theme, group A–Z / theme / stage
 term.html           one term (term.html?id=panna)
+videos.html         list of talks with transcripts
+video.html          one talk (video.html?id=ih0moT0bvgM): video, transcript, explained words
 about.html          stages, themes, how to type diacritics
 css/style.css
 js/common.js        shared helpers (loading data, diacritic-insensitive matching)
 js/search.js        the list page
 js/term.js          the term page; converts the term's Markdown to HTML with marked.js
+js/videos.js        the list of talks
+js/video.js         one talk: player, transcript, word meanings
 js/vendor/          marked.js (MIT licence)
 data/terms.json     metadata for every term
+data/videos.json    metadata for every talk: chapters, corrections, explained words
+transcripts/        transcripts copied from YouTube, for talks the podcast site does not have
 terms/*.md          the text for each term
 ```
 

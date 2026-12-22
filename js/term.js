@@ -26,6 +26,28 @@ function relatedSection(term, terms) {
     return section("Related terms", el("div", { class: "related-list" }, chips));
 }
 
+// Links to the parts of a talk that are about this term.
+function partLinks(video, entry) {
+    if (!entry.parts) return null;
+    return el("ul", { class: "part-links" }, entry.parts.map(part =>
+        el("li", {}, el("a", { class: "chip", href: videoUrl(video, { term: entry.id, t: toSeconds(part.from) }) },
+            part.from + " " + part.title))));
+}
+
+// Talks that explain this term: the videos in data/videos.json that name it
+// in their "terms" list.
+async function videoSection(term) {
+    let data;
+    try {
+        data = await loadVideos();
+    } catch (error) {
+        return null;    // the term page is still useful without the videos
+    }
+    const cards = data.videos.flatMap(video =>
+        (video.terms || []).filter(t => t.id === term.id).map(t => el("div", {}, videoCard(video, t), partLinks(video, t))));
+    return cards.length ? section("Explained in videos", el("div", { class: "term-videos" }, cards)) : null;
+}
+
 function pager(term, terms) {
     const sorted = [...terms].sort(compareTerms);
     const index = sorted.findIndex(t => t.id === term.id);
@@ -87,9 +109,12 @@ async function render() {
 
     const keywords = (term.keywords || []).filter(k => k && k.trim());
 
+    const videos = await videoSection(term);
+
     article.replaceChildren(...[
         head,
         markdown ? el("div", { class: "term-section" }, content) : null,
+        videos,
         keywords.length ? section("English keywords", el("p", { class: "keyword-list" }, keywords.join(" · "))) : null,
         relatedSection(term, data.terms),
         pager(term, data.terms)

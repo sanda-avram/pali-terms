@@ -1,0 +1,106 @@
+{
+    "transcriptBase": "https://sirimangalo-public.nyc3.cdn.digitaloceanspaces.com/podcast-mirror/",
+
+    "spoken": {
+        "kamma": ["karma", "karmas", "karmic", "karmically"],
+        "cetana": ["intention", "intentions", "volition", "volitional"],
+        "vipaka": ["result", "results"],
+        "kusala": ["wholesome"],
+        "akusala": ["unwholesome"],
+        "sati": ["mindful", "mindfulness"],
+        "lobha": ["greed"],
+        "dosa": ["anger", "angry"],
+        "tanha": ["craving"],
+        "upadana": ["clinging", "cling", "clings"],
+        "metta": ["loving kindness", "loving-kindness"],
+        "jhana": ["jhanas", "trance", "trances"],
+        "brahma": ["Brahma realms"],
+        "paccekabuddha": ["private Buddha"],
+        "bodhisatta": ["Bodhisattva"],
+        "dhamma": ["Dharma"],
+        "nibbana": ["Nirvana"]
+    },
+
+    "videos": [
+        {
+            "id": "ih0moT0bvgM",
+            "title": "Buddhist Explanation of Karma",
+            "teacher": "Yuttadhammo Bhikkhu",
+            "date": "2013-02-02",
+            "duration": "49:12",
+            "summary": "What kamma means in Buddhism, why intention is what counts, and the twelve kinds of kamma: by function, by order of effect and by time of effect.",
+            "terms": [
+                { "id": "kamma" },
+                { "id": "cetana", "at": "4:11", "about": "Why intention, and not the outward act, is what counts as kamma." },
+                { "id": "jhana", "at": "27:08", "about": "The jhānas as weighty wholesome kamma." },
+                { "id": "bodhisatta", "at": "37:20", "about": "Why our Bodhisatta needed six years to become enlightened." }
+            ],
+            "chapters": [
+                { "at": "0:00", "title": "Introduction" },
+                { "at": "1:15", "title": "Where the word karma comes from" },
+                { "at": "4:11", "title": "Intention is what counts" },
+                { "at": "6:11", "title": "Cause and effect in the mind" },
+                { "at": "8:59", "title": "How deeds bring happiness or suffering" },
+                { "at": "12:04", "title": "Not one-to-one" },
+                { "at": "13:32", "title": "Four kinds by function" },
+                { "at": "23:05", "title": "Kamma and rebirth" },
+                { "at": "25:04", "title": "Four kinds by order of effect" },
+                { "at": "32:42", "title": "Four kinds by time of effect" },
+                { "at": "40:01", "title": "Why it is complex" },
+                { "at": "41:36", "title": "Going beyond kamma" },
+                { "at": "46:15", "title": "Summary and closing" }
+            ],
+            "corrections": [
+                ["aunt's death", "ant's death"],
+                ["ahosikam", "ahosi-kamma"],
+                ["Angulimala", "Aṅgulimāla"]
+            ],
+            "words": [
+                { "at": "13:53", "pali": "janaka-kamma", "english": "productive kamma", "note": "Kamma that brings about a result of its own. From janaka, “producing”." },
+                { "at": "14:57", "pali": "upatthambhaka-kamma", "english": "supportive kamma", "note": "Does not produce a result itself, but strengthens or prolongs the result of another kamma." },
+                { "at": "17:08", "pali": "upapīḷaka-kamma", "english": "obstructive kamma", "note": "Weakens or shortens the result of another kamma." },
+                { "at": "20:19", "pali": "upaghātaka-kamma", "english": "destructive kamma", "note": "Cuts off the result of another, weaker kamma completely." },
+                { "at": "20:44", "pali": "Aṅgulimāla", "english": "“garland of fingers”", "note": "The killer who became an arahant. His story is told in the Aṅgulimāla Sutta (MN 86)." },
+                { "at": "25:10", "pali": "garuka-kamma", "english": "weighty kamma", "note": "So strong that it always takes effect first, for good (the jhānas) or for bad." },
+                { "at": "26:06", "pali": "ānantariya-kamma", "english": "kamma with immediate result", "note": "The five gravest deeds, whose result comes in the very next life: killing one's mother, father or an arahant, wounding a Buddha, and splitting the Saṅgha." },
+                { "at": "28:12", "pali": "āsanna-kamma", "english": "death-proximate kamma", "note": "Done, or remembered, just before death. From āsanna, “near”." },
+                { "at": "29:40", "pali": "āciṇṇa-kamma", "english": "habitual kamma", "note": "What a person has done again and again. From āciṇṇa, “practised”." },
+                { "at": "30:26", "pali": "kaṭattā-kamma", "english": "reserve kamma", "note": "Any other deed, taking effect simply “because it was done”, when none of the first three applies." },
+                { "at": "33:25", "pali": "diṭṭhadhammavedanīya-kamma", "english": "to be experienced in this life", "note": "From diṭṭhadhamma, “the visible state”, meaning the present life, and vedanīya, “to be experienced”." },
+                { "at": "35:35", "pali": "upapajjavedanīya-kamma", "english": "to be experienced in the next life", "note": "From upapajja, “having been reborn”, and vedanīya, “to be experienced”." },
+                { "at": "36:07", "pali": "aparāpariyavedanīya-kamma", "english": "to be experienced in some later life", "note": "Can take effect in any life after the next one, whenever the conditions are right." },
+                { "at": "39:14", "pali": "ahosi-kamma", "english": "lapsed kamma", "note": "Kamma that no longer gives a result. Ahosi means “it was”." }
+            ]
+        },
+        {
+            "id": "B2AEu4B82tw",
+            "title": "Introduction to Mindfulness Meditation",
+            "teacher": "Yuttadhammo Bhikkhu",
+            "date": "2019-06-01",
+            "duration": "36:06",
+            "summary": "The practice explained through six Pāḷi words: vipassanā, satipaṭṭhāna, kāya, vedanā, citta and dhamma.",
+            "transcript": "transcripts/B2AEu4B82tw.txt",
+            "terms": [
+                {
+                    "id": "citta",
+                    "about": "Citta as the third foundation of mindfulness: noticing that the mind is thinking.",
+                    "parts": [
+                        { "from": "2:14", "to": "2:55", "title": "Context", "about": "Why it is worth remembering six Pāḷi words for the practice." },
+                        { "from": "3:26", "to": "3:58", "title": "Pronunciation", "about": "Citta is said together with the other foundations: kāya, vedanā, citta, dhamma." },
+                        { "from": "27:21", "to": "29:16", "title": "Explanation", "about": "Citta means the mind. In practice this is mostly thinking: when you notice it, you note “thinking”, without trying to stop it or judging it as good or bad." }
+                    ]
+                }
+            ],
+            "corrections": [
+                ["understand poly", "understand Pāḷi"],
+                ["Kyah vadhana Tita dama", "kāya, vedanā, citta, dhamma"],
+                ["guy with a", "kāya, vedanā,"],
+                ["with a cheetah dumb", "vedanā, citta, dhamma."],
+                ["cheetah damn", "citta, dhamma."],
+                ["satipatthana guy", "satipaṭṭhāna, kāya,"],
+                ["cheetah cheetah", "citta. Citta"],
+                ["cheetah", "citta"]
+            ]
+        }
+    ]
+}

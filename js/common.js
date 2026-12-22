@@ -1,4 +1,4 @@
-// Pāḷi Terms: helpers shared by index.html and term.html
+// Pāḷi Terms: helpers shared by all pages
 
 const DATA_URL = "data/terms.json";
 
@@ -59,7 +59,7 @@ function el(tag, attrs, ...children) {
         if (key === "class") node.className = value;
         else node.setAttribute(key, value);
     }
-    for (const child of children.flat()) {
+    for (const child of children.flat(Infinity)) {
         if (child === undefined || child === null) continue;
         node.append(child instanceof Node ? child : String(child));
     }
@@ -68,4 +68,42 @@ function el(tag, attrs, ...children) {
 
 function termUrl(id) {
     return "term.html?id=" + encodeURIComponent(id);
+}
+
+// ---------- Videos ----------
+
+// Load data/videos.json once.
+async function loadVideos() {
+    const response = await fetch("data/videos.json");
+    if (!response.ok) throw new Error("(" + response.status + ")");
+    return response.json();
+}
+
+// "1:02:03" or "2:03" → seconds
+function toSeconds(time) {
+    return String(time).split(":").reduce((total, part) => total * 60 + Number(part), 0);
+}
+
+// The address of a video, at a moment or with only the parts about one term.
+function videoUrl(video, options) {
+    const params = new URLSearchParams({ id: video.id, ...options });
+    return "video.html?" + params;
+}
+
+// The card of a video. With an entry of its "terms" list, it opens the video
+// at that moment ("at") or with only the parts about that term ("parts").
+function videoCard(video, moment) {
+    const { id, at, about, parts } = moment || {};
+    const text = about || video.summary;
+    const detail = parts ? parts.length + (parts.length === 1 ? " part" : " parts") : at ? "from " + at : video.duration;
+    return el("a", {
+        class: "video-card",
+        href: videoUrl(video, parts ? { term: id } : at ? { t: toSeconds(at) } : {})
+    },
+        el("img", { src: "https://i.ytimg.com/vi/" + video.id + "/hqdefault.jpg", alt: "", loading: "lazy" }),
+        el("span", { class: "video-card-text" },
+            el("strong", {}, video.title),
+            el("small", {}, [video.teacher, detail].filter(Boolean).join(" · ")),
+            text ? el("span", {}, text) : null)
+    );
 }
