@@ -29,12 +29,12 @@
 
 /* On a term page: picture on the left, text on the right. */
 .term-videos { display: grid; gap: 12px; }
-.term-videos .video-card { display: flex; height: auto; }
-.term-videos .video-card img { width: 200px; flex: none; align-self: flex-start; }
+.term-videos .video-card { display: flex; align-items: center; height: auto; }
+.term-videos .video-card img { width: 200px; flex: none; margin: 14px 0 14px 14px; border-radius: 6px; }
 
 @media (max-width: 600px) {
     .term-videos .video-card { display: block; }
-    .term-videos .video-card img { width: 100%; }
+    .term-videos .video-card img { width: 100%; margin: 0; border-radius: 0; }
 }
 
 .part-links { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 0; padding: 0; list-style: none; }
