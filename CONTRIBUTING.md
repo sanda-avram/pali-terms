@@ -83,6 +83,7 @@ Most talks by Yuttadhammo Bhikkhu are also on the [Sirimangalo podcast site](htt
 | `corrections` | Words the automatic transcript got wrong: first as written there, then the right form |
 | `words` | Explanations shown in a box at that moment of the talk, in order of time |
 | `transcript` | Only if the podcast site has no transcript: your own file, for example `transcripts/ID.txt` or `transcripts/ID.srt` |
+| `transcriptNote` | A sentence shown above your own transcript, for example that it was edited |
 
 ### Only some parts of a talk
 

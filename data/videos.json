@@ -80,17 +80,18 @@
             "duration": "36:06",
             "summary": "The practice explained through six Pāḷi words: vipassanā, satipaṭṭhāna, kāya, vedanā, citta and dhamma.",
             "transcript": "transcripts/B2AEu4B82tw.txt",
+            "transcriptNote": "The transcript is based on YouTube's automatic one, lightly edited for readability.",
             "chapters": [
                 { "at": "0:25", "title": "Introduction" },
-                { "at": "2:17", "title": "Six words to remember" },
-                { "at": "4:04", "title": "Why it helps to memorize them" },
-                { "at": "7:03", "title": "Vipassanā: seeing clearly" },
-                { "at": "18:24", "title": "Satipaṭṭhāna: the bases of remembering" },
-                { "at": "22:19", "title": "Kāya: the body" },
+                { "at": "2:14", "title": "Six words to remember" },
+                { "at": "3:58", "title": "Why it helps to memorize them" },
+                { "at": "7:07", "title": "Vipassanā: seeing clearly" },
+                { "at": "18:29", "title": "Satipaṭṭhāna: the bases of remembering" },
+                { "at": "22:29", "title": "Kāya: the body" },
                 { "at": "25:34", "title": "Vedanā: feelings" },
-                { "at": "27:14", "title": "Citta: the mind" },
+                { "at": "27:21", "title": "Citta: the mind" },
                 { "at": "29:16", "title": "Dhamma: the hindrances and the senses" },
-                { "at": "35:09", "title": "Closing" }
+                { "at": "35:18", "title": "Closing" }
             ],
             "terms": [
                 {
@@ -143,7 +144,7 @@
                     "parts": [
                         { "from": "2:14", "to": "2:55", "title": "Context", "about": "Why it is worth remembering six Pāḷi words for the practice." },
                         { "from": "3:23", "to": "3:58", "title": "Pronunciation", "about": "Vedanā is said together with the other foundations: kāya, vedanā, citta, dhamma." },
-                        { "from": "25:34", "to": "27:14", "title": "Explanation", "about": "Vedanā means feelings: happy, unhappy or neutral. When one becomes clear, you note it, for example “pain” or “calm”, until it goes away, and then return to the body." }
+                        { "from": "25:34", "to": "27:21", "title": "Explanation", "about": "Vedanā means feelings: happy, unhappy or neutral. When one becomes clear, you note it, for example “pain” or “calm”, until it goes away, and then return to the body." }
                     ]
                 },
                 {
@@ -152,45 +153,9 @@
                     "parts": [
                         { "from": "2:14", "to": "2:55", "title": "Context", "about": "Why it is worth remembering six Pāḷi words for the practice." },
                         { "from": "3:29", "to": "3:58", "title": "Pronunciation", "about": "Dhamma is said together with the other foundations: kāya, vedanā, citta, dhamma." },
-                        { "from": "29:17", "to": "35:09", "title": "Explanation", "about": "Dhamma is the hardest of the six words to translate. The talk covers two groups: the five hindrances (liking, disliking, drowsiness, distraction and doubt) and, briefly, the senses." }
+                        { "from": "29:17", "to": "35:18", "title": "Explanation", "about": "Dhamma is the hardest of the six words to translate. The talk covers two groups: the five hindrances (liking, disliking, drowsiness, distraction and doubt) and, briefly, the senses." }
                     ]
                 }
-            ],
-            "corrections": [
-                ["understand poly", "understand Pāḷi"],
-                ["Kyah vadhana Tita dama", "kāya, vedanā, citta, dhamma"],
-                ["guy with a", "kāya, vedanā,"],
-                ["with a cheetah dumb", "vedanā, citta, dhamma."],
-                ["cheetah damn", "citta, dhamma."],
-                ["satipatthana guy", "satipaṭṭhāna, kāya,"],
-                ["cheetah cheetah", "citta. Citta"],
-                ["cheetah", "citta"],
-                ["rebus on that", "vipassanā"],
-                ["we passionately putana kya vide and I did", "vipassanā, satipaṭṭhāna, kāya, vedanā, citta, dhamma"],
-                ["the damn minds", "the Dhamma"],
-                ["we pass and now we", "vipassanā"],
-                ["pass our knives", "is"],
-                ["on us at the putana kaya weed and Adam", "vipassanā, satipaṭṭhāna, kāya, vedanā, citta, dhamma"],
-                ["we pass on", "vipassanā"],
-                ["vasin I mean", "passanā means"],
-                ["we means clearly", "vi means clearly"],
-                ["besan is", "vipassanā is"],
-                ["me busting out", "vipassanā"],
-                ["seti putana", "satipaṭṭhāna"],
-                ["Sethi", "sati"],
-                ["sethi", "sati"],
-                ["Sathya", "sati"],
-                ["socity", "so sati"],
-                ["but Hana", "paṭṭhāna"],
-                ["gaya we'd the nod on me", "kāya, vedanā, citta, dhamma"],
-                ["so that sateen", "so that's sati"],
-                ["force at the baton of", "four satipaṭṭhānas,"],
-                ["developing Santi", "developing sati"],
-                ["kiya we do not get that done so kiya", "kāya, vedanā, citta, dhamma. So kāya"],
-                ["Wade and Zoe denies", "vedanā, so vedanā is"],
-                ["dumb my demise", "dhamma. Dhamma is"],
-                ["Damas", "dhammas"],
-                ["the census", "the senses"]
             ]
         },
         {

@@ -359,7 +359,7 @@ async function renderVideo() {
         transcript.replaceChildren(
             el("p", { class: "transcript-help" }, !cues.length ? "The words of this talk have not been added yet. Click a time to play that part. " + problem : [
                 "Click a sentence to play the video from there. Click an underlined word for its meaning. ",
-                video.transcript ? "The transcript was made automatically by YouTube and may contain mistakes." : [
+                video.transcriptNote ? video.transcriptNote : video.transcript ? "The transcript was made automatically by YouTube and may contain mistakes." : [
                     "The transcript was made automatically by the ",
                     el("a", { href: "https://podcast.sirimangalo.org/", target: "_blank", rel: "noopener" }, "Sirimangalo podcast site"),
                     " and may contain mistakes. The explanations in boxes are added by this site."]]),
