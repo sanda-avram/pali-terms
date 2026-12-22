@@ -89,6 +89,51 @@
                         { "from": "3:26", "to": "3:58", "title": "Pronunciation", "about": "Citta is said together with the other foundations: kāya, vedanā, citta, dhamma." },
                         { "from": "27:21", "to": "29:16", "title": "Explanation", "about": "Citta means the mind. In practice this is mostly thinking: when you notice it, you note “thinking”, without trying to stop it or judging it as good or bad." }
                     ]
+                },
+                {
+                    "id": "vipassana",
+                    "about": "Vipassanā as seeing clearly: the immediate aim of the practice.",
+                    "parts": [
+                        { "from": "2:14", "to": "2:55", "title": "Context", "about": "Why it is worth remembering six Pāḷi words for the practice." },
+                        { "from": "2:55", "to": "3:08", "title": "Pronunciation", "about": "The first of the six words." },
+                        { "from": "7:07", "to": "18:29", "title": "Explanation", "about": "Vipassanā means seeing clearly, a closer meaning than “insight”. Letting go comes from seeing clearly that every experience is impermanent, unsatisfying and non-self." }
+                    ]
+                },
+                {
+                    "id": "satipatthana",
+                    "about": "Satipaṭṭhāna as the bases on which sati, remembering the present, is developed.",
+                    "parts": [
+                        { "from": "2:14", "to": "2:55", "title": "Context", "about": "Why it is worth remembering six Pāḷi words for the practice." },
+                        { "from": "3:08", "to": "3:20", "title": "Pronunciation", "about": "The second of the six words." },
+                        { "from": "18:29", "to": "22:29", "title": "Explanation", "about": "Sati is the ability to remember, here to remember the present experience just as it is. Paṭṭhāna is the base on which it is developed. The other four words name these bases." }
+                    ]
+                },
+                {
+                    "id": "kaya",
+                    "about": "Kāya as the first foundation of mindfulness, and the object to start with.",
+                    "parts": [
+                        { "from": "2:14", "to": "2:55", "title": "Context", "about": "Why it is worth remembering six Pāḷi words for the practice." },
+                        { "from": "3:20", "to": "3:58", "title": "Pronunciation", "about": "Kāya is said together with the other foundations: kāya, vedanā, citta, dhamma." },
+                        { "from": "22:29", "to": "25:34", "title": "Explanation", "about": "Kāya means the body. It is a good place to start because it is always there: the rising and falling of the stomach, sitting, and each step in walking meditation." }
+                    ]
+                },
+                {
+                    "id": "vedana",
+                    "about": "Vedanā as the second foundation of mindfulness: pleasant, painful and neutral feelings.",
+                    "parts": [
+                        { "from": "2:14", "to": "2:55", "title": "Context", "about": "Why it is worth remembering six Pāḷi words for the practice." },
+                        { "from": "3:23", "to": "3:58", "title": "Pronunciation", "about": "Vedanā is said together with the other foundations: kāya, vedanā, citta, dhamma." },
+                        { "from": "25:34", "to": "27:14", "title": "Explanation", "about": "Vedanā means feelings: happy, unhappy or neutral. When one becomes clear, you note it, for example “pain” or “calm”, until it goes away, and then return to the body." }
+                    ]
+                },
+                {
+                    "id": "dhamma",
+                    "about": "Dhamma as the fourth foundation of mindfulness, beginning with the five hindrances.",
+                    "parts": [
+                        { "from": "2:14", "to": "2:55", "title": "Context", "about": "Why it is worth remembering six Pāḷi words for the practice." },
+                        { "from": "3:29", "to": "3:58", "title": "Pronunciation", "about": "Dhamma is said together with the other foundations: kāya, vedanā, citta, dhamma." },
+                        { "from": "29:17", "to": "35:09", "title": "Explanation", "about": "Dhamma is the hardest of the six words to translate. The talk covers two groups: the five hindrances (liking, disliking, drowsiness, distraction and doubt) and, briefly, the senses." }
+                    ]
                 }
             ],
             "corrections": [
@@ -99,7 +144,28 @@
                 ["cheetah damn", "citta, dhamma."],
                 ["satipatthana guy", "satipaṭṭhāna, kāya,"],
                 ["cheetah cheetah", "citta. Citta"],
-                ["cheetah", "citta"]
+                ["cheetah", "citta"],
+                ["rebus on that", "vipassanā"],
+                ["we pass on", "vipassanā"],
+                ["vasin I mean", "passanā means"],
+                ["we means clearly", "vi means clearly"],
+                ["besan is", "vipassanā is"],
+                ["me busting out", "vipassanā"],
+                ["seti putana", "satipaṭṭhāna"],
+                ["Sethi", "sati"],
+                ["sethi", "sati"],
+                ["Sathya", "sati"],
+                ["socity", "so sati"],
+                ["but Hana", "paṭṭhāna"],
+                ["gaya we'd the nod on me", "kāya, vedanā, citta, dhamma"],
+                ["so that sateen", "so that's sati"],
+                ["force at the baton of", "four satipaṭṭhānas,"],
+                ["developing Santi", "developing sati"],
+                ["kiya we do not get that done so kiya", "kāya, vedanā, citta, dhamma. So kāya"],
+                ["Wade and Zoe denies", "vedanā, so vedanā is"],
+                ["dumb my demise", "dhamma. Dhamma is"],
+                ["Damas", "dhammas"],
+                ["the census", "the senses"]
             ]
         }
     ]
