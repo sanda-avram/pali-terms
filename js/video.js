@@ -40,9 +40,10 @@ function parseSrt(text) {
 }
 
 // Text copied from "Show transcript" on YouTube: a time, then the words, on
-// the same line or on the next ones. Anything before the first time is ignored.
+// the same line or on the next ones. Anything before the first time is ignored,
+// and so are YouTube's own headings ("Chapter 1: ...").
 function parseYouTubeText(text) {
-    const spokenTime = "(?:\\d+ (?:hour|minute|second)s?(?:, )?)";
+    const spokenTime = "(?:(?:1 (?:hour|minute|second)|\\d+ (?:hours|minutes|seconds))(?:, )?)";
     const timeLine = new RegExp("^((?:\\d+:)?\\d+:\\d\\d)\\s*" + spokenTime + "*\\s*(.*)$");
     const onlySpokenTime = new RegExp("^" + spokenTime + "+$");
     const result = [];
@@ -50,7 +51,7 @@ function parseYouTubeText(text) {
         const line = raw.trim();
         const match = line.match(timeLine);
         if (match) result.push({ start: toSeconds(match[1]), text: match[2] });
-        else if (line && result.length && !onlySpokenTime.test(line)) {
+        else if (line && result.length && !onlySpokenTime.test(line) && !/^Chapter \d+:/.test(line)) {
             const last = result[result.length - 1];
             last.text = (last.text + " " + line).trim();
         }
@@ -269,7 +270,7 @@ function renderParts(video, parts, finder) {
     return parts.flatMap(part => {
         const from = toSeconds(part.from);
         const to = part.to ? toSeconds(part.to) : Infinity;
-        const list = all.filter(cue => cue.end > from && cue.start < to);
+        const list = all.filter(cue => cue.end > from + 0.5 && cue.start < to);
         const words = (video.words || []).filter(w => toSeconds(w.at) >= from && toSeconds(w.at) < to);
         cues.push(...list);
         return [

@@ -80,7 +80,27 @@
             "duration": "36:06",
             "summary": "The practice explained through six Pāḷi words: vipassanā, satipaṭṭhāna, kāya, vedanā, citta and dhamma.",
             "transcript": "transcripts/B2AEu4B82tw.txt",
+            "chapters": [
+                { "at": "0:25", "title": "Introduction" },
+                { "at": "2:17", "title": "Six words to remember" },
+                { "at": "4:04", "title": "Why it helps to memorize them" },
+                { "at": "7:03", "title": "Vipassanā: seeing clearly" },
+                { "at": "18:24", "title": "Satipaṭṭhāna: the bases of remembering" },
+                { "at": "22:19", "title": "Kāya: the body" },
+                { "at": "25:34", "title": "Vedanā: feelings" },
+                { "at": "27:14", "title": "Citta: the mind" },
+                { "at": "29:16", "title": "Dhamma: the hindrances and the senses" },
+                { "at": "35:09", "title": "Closing" }
+            ],
             "terms": [
+                {
+                    "id": "sati",
+                    "about": "Sati as remembering the present experience, just as it is.",
+                    "parts": [
+                        { "from": "18:35", "to": "18:56", "title": "Meaning", "about": "Sati is usually translated as mindfulness, but it means the ability to remember." },
+                        { "from": "19:37", "to": "22:19", "title": "Explanation", "about": "What is remembered is the present, not the past or the future: pain is just pain, seeing is just seeing. Noting “pain, pain” is a way to develop sati." }
+                    ]
+                },
                 {
                     "id": "citta",
                     "about": "Citta as the third foundation of mindfulness: noticing that the mind is thinking.",
@@ -146,6 +166,11 @@
                 ["cheetah cheetah", "citta. Citta"],
                 ["cheetah", "citta"],
                 ["rebus on that", "vipassanā"],
+                ["we passionately putana kya vide and I did", "vipassanā, satipaṭṭhāna, kāya, vedanā, citta, dhamma"],
+                ["the damn minds", "the Dhamma"],
+                ["we pass and now we", "vipassanā"],
+                ["pass our knives", "is"],
+                ["on us at the putana kaya weed and Adam", "vipassanā, satipaṭṭhāna, kāya, vedanā, citta, dhamma"],
                 ["we pass on", "vipassanā"],
                 ["vasin I mean", "passanā means"],
                 ["we means clearly", "vi means clearly"],
@@ -166,6 +191,29 @@
                 ["dumb my demise", "dhamma. Dhamma is"],
                 ["Damas", "dhammas"],
                 ["the census", "the senses"]
+            ]
+        },
+        {
+            "id": "4saOHzfZKcE",
+            "title": "Ask a Monk: Ajaan Tong",
+            "teacher": "Yuttadhammo Bhikkhu",
+            "date": "2011-10-09",
+            "duration": "14:52",
+            "summary": "Yuttadhammo Bhikkhu remembers his teacher Ajaan Tong: his mindfulness, his simple way of teaching, and how he explained morality, concentration and wisdom.",
+            "terms": [
+                {
+                    "id": "panna",
+                    "about": "Paññā as knowing thoroughly what is happening in the present moment.",
+                    "parts": [
+                        { "from": "6:18", "to": "8:15", "title": "Context", "about": "The three trainings: morality brings the mind back, concentration keeps it on the object, and wisdom knows the object." },
+                        { "from": "8:16", "to": "8:39", "title": "Explanation", "about": "Paññā means to know thoroughly. Knowing “this is rising” while it happens is already wisdom, because the mind stays with reality." }
+                    ]
+                }
+            ],
+            "corrections": [
+                ["pannyasikha", "paññā-sikkhā"],
+                ["Panya", "Paññā"],
+                ["panya", "paññā"]
             ]
         }
     ]
